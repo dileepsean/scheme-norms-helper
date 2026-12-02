@@ -1,0 +1,2887 @@
+{
+  "meta": {
+    "lastReviewed": "2026-12-02",
+    "owner": "Dr. Y. Dileepsean",
+    "org": "AiGri Works",
+    "orgUrl": "https://www.aigriworks.com",
+    "title": {
+      "en": "AiGri Scheme Desk",
+      "te": "ఐగ్రి పథక డెస్క్"
+    },
+    "tagline": {
+      "en": "A free check of Indian agri-infrastructure scheme eligibility, support and technical norms before a Detailed Project Report.",
+      "te": "వివరణాత్మక ప్రాజెక్టు నివేదిక (DPR) రాయడానికి ముందు భారత వ్యవసాయ మౌలిక సదుపాయ పథకాల అర్హత, సహాయం మరియు సాంకేతిక ప్రమాణాల ఉచిత పరిశీలన."
+    }
+  },
+  "schemes": [
+    {
+      "id": "aif",
+      "abbr": "AIF",
+      "name": {
+        "en": "Agriculture Infrastructure Fund",
+        "te": "వ్యవసాయ మౌలిక సదుపాయాల నిధి"
+      },
+      "ministry": {
+        "en": "Department of Agriculture & Farmers Welfare",
+        "te": "వ్యవసాయ మరియు రైతు సంక్షేమ శాఖ"
+      },
+      "portal": "https://agriinfra.dac.gov.in/Home",
+      "guideline": {
+        "title": "Revised Scheme Guidelines, September 2024",
+        "url": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf"
+      },
+      "headline": {
+        "en": "3% interest subvention on up to ₹2 crore for 7 years. No capital subsidy.",
+        "te": "₹2 కోట్ల వరకు 7 సంవత్సరాలు 3% వడ్డీ రాయితీ. మూలధన సబ్సిడీ లేదు."
+      },
+      "summary": {
+        "en": "A central financing facility for post-harvest infrastructure and viable farming assets. The Centre pays 3% interest subvention and the credit-guarantee fee. It does not pay a capital subsidy.",
+        "te": "పోస్ట్ హార్వెస్ట్ మౌలిక సదుపాయాలు మరియు ఆచరణీయ వ్యవసాయ ఆస్తుల కోసం కేంద్ర రుణ సదుపాయం. కేంద్రం 3% వడ్డీ రాయితీ మరియు క్రెడిట్ గ్యారంటీ రుసుము భరిస్తుంది. మూలధన సబ్సిడీ ఇవ్వదు."
+      },
+      "window": {
+        "en": "The September 2024 guidelines say the scheme runs from 2020-21 to 2032-33, and that loan disbursement completes by the end of FY 2025-26. Whether a new sanction is still being accepted should be confirmed on the portal.",
+        "te": "సెప్టెంబర్ 2024 మార్గదర్శకాల ప్రకారం పథకం 2020-21 నుండి 2032-33 వరకు, రుణ పంపిణీ 2025-26 ఆర్థిక సంవత్సరం చివరి వరకు. కొత్త మంజూరు ఇంకా తీసుకుంటున్నారా అనేది పోర్టల్‌లో ధృవీకరించండి."
+      },
+      "norms": [
+        {
+          "id": "aif-is-rate",
+          "parameter": {
+            "en": "Interest subvention",
+            "te": "వడ్డీ రాయితీ"
+          },
+          "value": "3",
+          "unit": {
+            "en": "% per annum",
+            "te": "% ప్రతి సంవత్సరం"
+          },
+          "applicability": {
+            "en": "On the term loan, for a maximum of 7 years.",
+            "te": "టర్మ్ లోన్‌పై, గరిష్ఠం 7 సంవత్సరాలు."
+          },
+          "status": "verified",
+          "sourceTitle": "AIF Revised Scheme Guidelines, September 2024, paragraph 5",
+          "sourceUrl": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "aif-is-cap",
+          "parameter": {
+            "en": "Subvention ceiling",
+            "te": "రాయితీ పరిమితి"
+          },
+          "value": "2 crore",
+          "unit": {
+            "en": "₹ of loan per project in one location",
+            "te": "₹ రుణం, ఒక ప్రాంతంలో ఒక ప్రాజెక్టుకు"
+          },
+          "applicability": {
+            "en": "The loan may be larger. Subvention applies only up to ₹2 crore. Several projects in one location share that ₹2 crore cap. A location is a village or town with its own LGD code.",
+            "te": "రుణం ఎక్కువ ఉండవచ్చు. రాయితీ ₹2 కోట్ల వరకే. ఒకే ప్రాంతంలోని పలు ప్రాజెక్టులు ఆ ₹2 కోట్ల పరిమితిని పంచుకుంటాయి. ప్రాంతం అంటే ప్రత్యేక LGD కోడ్ ఉన్న గ్రామం లేదా పట్టణం."
+          },
+          "status": "verified",
+          "sourceTitle": "AIF Revised Scheme Guidelines, September 2024, paragraphs 5 and 8",
+          "sourceUrl": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "aif-tenure",
+          "parameter": {
+            "en": "Repayment period covered by the facility",
+            "te": "సదుపాయం కింద తిరిగి చెల్లింపు కాలం"
+          },
+          "value": "7",
+          "unit": {
+            "en": "years maximum, including moratorium",
+            "te": "గరిష్ఠ సంవత్సరాలు, మారటోరియం కలిపి"
+          },
+          "applicability": {
+            "en": "Moratorium on repayment up to 2 years, inside the 7-year maximum.",
+            "te": "తిరిగి చెల్లింపుపై మారటోరియం 2 సంవత్సరాల వరకు, 7 సంవత్సరాల గరిష్ఠ పరిమితిలోపల."
+          },
+          "status": "verified",
+          "sourceTitle": "AIF Revised Scheme Guidelines, September 2024, paragraph 4",
+          "sourceUrl": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "aif-promoter",
+          "parameter": {
+            "en": "Promoter contribution",
+            "te": "ప్రమోటర్ వాటా"
+          },
+          "value": "10",
+          "unit": {
+            "en": "% of project cost, minimum",
+            "te": "% ప్రాజెక్టు వ్యయం, కనిష్ఠం"
+          },
+          "applicability": {
+            "en": "Capital subsidy from another scheme counts as promoter contribution. At least 10% of project cost must still be the promoter's own contribution.",
+            "te": "ఇతర పథకపు మూలధన సబ్సిడీ ప్రమోటర్ వాటాలో లెక్క. అయినా ప్రాజెక్టు వ్యయంలో కనీసం 10% ప్రమోటర్ సొంత వాటా అయి ఉండాలి."
+          },
+          "status": "verified",
+          "sourceTitle": "AIF Revised Scheme Guidelines, September 2024, paragraph 13",
+          "sourceUrl": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "aif-lending-cap",
+          "parameter": {
+            "en": "Cap on lending rate for the subvented portion",
+            "te": "రాయితీ వర్తించే భాగంపై వడ్డీ పరిమితి"
+          },
+          "value": "9",
+          "unit": {
+            "en": "% per annum maximum",
+            "te": "% ప్రతి సంవత్సరం గరిష్ఠం"
+          },
+          "applicability": {
+            "en": "6-monthly or annual MCLR plus 100 basis points (floating), subject to a maximum of 9% per annum, on the loan up to ₹2 crore. The September 2024 guideline says the cap is settled with lenders and then circulated. This figure is the cap stated in the MANAGE scheme brochure and the MoFPI convergence SOP. Above ₹2 crore, the bank may price the excess at a market rate.",
+            "te": "₹2 కోట్ల వరకు రుణంపై 6 నెలల లేదా వార్షిక MCLR పై 100 బేసిస్ పాయింట్లు, గరిష్ఠం సంవత్సరానికి 9%. సెప్టెంబర్ 2024 మార్గదర్శకం పరిమితిని రుణదాతలతో నిర్ణయించి ప్రసారం చేస్తారని చెబుతుంది. ఈ సంఖ్య MANAGE బ్రోషర్ మరియు MoFPI కన్వర్జెన్స్ SOPలో ఉంది. ₹2 కోట్లకు మించిన భాగానికి బ్యాంకు మార్కెట్ వడ్డీ వేయవచ్చు."
+          },
+          "status": "verified",
+          "sourceTitle": "MANAGE AIF brochure; MoFPI SOP on AIF convergence with PMFME and PMKSY",
+          "sourceUrl": "https://www.manage.gov.in/aif/AIF%20Brochure.pdf",
+          "lastVerified": "2026-12-02",
+          "note": {
+            "en": "Second source: https://pmfme.mofpi.gov.in/newsletters/docs/Standard%20Operating%20Procedure%20for%20Convergence%20of%20AIF%20of%20DA&FW%20with%20PMFME%20and%20PMKSY%20of%20MoFPI.pdf — yearly MCLR + 100 basis points, upper limit 9% ROI. Live bank rates are listed at https://agriinfra.dac.gov.in/Home/InterestRate.",
+            "te": "రెండో మూలం MoFPI కన్వర్జెన్స్ SOP: వార్షిక MCLR + 100 బేసిస్ పాయింట్లు, గరిష్ఠం 9%. బ్యాంకు వడ్డీలు AIF పోర్టల్‌లో ఉన్నాయి."
+          }
+        },
+        {
+          "id": "aif-guarantee-fee",
+          "parameter": {
+            "en": "Credit guarantee",
+            "te": "క్రెడిట్ గ్యారంటీ"
+          },
+          "value": "Available for a loan up to ₹2 crore",
+          "unit": {
+            "en": "CGTMSE; guarantee fee paid by the Government",
+            "te": "CGTMSE; రుసుము ప్రభుత్వం చెల్లిస్తుంది"
+          },
+          "applicability": {
+            "en": "FPOs may instead use the guarantee facility under the DA&FW FPO promotion scheme. FPOs are also eligible for the NABSanrakshan credit guarantee fee reimbursement under AIF.",
+            "te": "FPOలు DA&FW FPO ప్రోత్సాహ పథకంలోని గ్యారంటీని వాడవచ్చు. FPOలకు AIF కింద NABSanrakshan గ్యారంటీ రుసుము రీయింబర్స్‌మెంట్ కూడా అర్హత."
+          },
+          "status": "verified",
+          "sourceTitle": "AIF Revised Scheme Guidelines, September 2024, paragraph 5",
+          "sourceUrl": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "aif-cgtmse-cover-percent",
+          "parameter": {
+            "en": "CGTMSE coverage percentage and guarantee tenure",
+            "te": "CGTMSE కవరేజీ శాతం మరియు గ్యారంటీ కాలం"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "The AIF guideline says coverage is available and the fee is paid by the Government. It does not state the coverage percent. A later portal circular changes guarantee tenure from (2+5) years to (2+8) years; the percent was not read from that circular in this review.",
+            "te": "AIF మార్గదర్శకం కవరేజీ ఉందని, రుసుము ప్రభుత్వం చెల్లిస్తుందని చెబుతుంది. శాతం పేర్కొనలేదు. తర్వాతి సర్క్యులర్ గ్యారంటీ కాలాన్ని (2+5) నుండి (2+8) సంవత్సరాలకు మార్చింది; శాతం ఈ సమీక్షలో ఆ సర్క్యులర్ నుండి చదవలేదు."
+          },
+          "status": "unverified",
+          "sourceTitle": "AIF portal circulars list",
+          "sourceUrl": "https://agriinfra.dac.gov.in/Home/Circulars",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "aif-project-limit",
+          "parameter": {
+            "en": "Projects per private entity",
+            "te": "ప్రైవేట్ సంస్థకు ప్రాజెక్టుల పరిమితి"
+          },
+          "value": "25",
+          "unit": {
+            "en": "projects maximum, in different LGD locations",
+            "te": "గరిష్ఠ ప్రాజెక్టులు, వేర్వేరు LGD ప్రాంతాల్లో"
+          },
+          "applicability": {
+            "en": "The 25-project limit does not apply to state agencies, cooperatives, national and state cooperative federations, FPOs, FPO federations, SHGs and SHG federations. APMCs may take more than one infrastructure type inside the designated market area, each with subvention up to ₹2 crore.",
+            "te": "25 ప్రాజెక్టుల పరిమితి రాష్ట్ర సంస్థలు, సహకార సంఘాలు, జాతీయ మరియు రాష్ట్ర సమాఖ్యలు, FPOలు, SHGలు మరియు వాటి సమాఖ్యలకు వర్తించదు. APMCలు తమ మార్కెట్ ప్రాంతంలో వేర్వేరు మౌలిక రకాలకు ఒక్కోదానికి ₹2 కోట్ల వరకు రాయితీ పొందవచ్చు."
+          },
+          "status": "verified",
+          "sourceTitle": "AIF Revised Scheme Guidelines, September 2024, paragraph 8",
+          "sourceUrl": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "aif-sanction-open",
+          "parameter": {
+            "en": "Whether new AIF sanctions are open after FY 2025-26",
+            "te": "2025-26 తర్వాత కొత్త AIF మంజూరులు తెరిచి ఉన్నాయా"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "The September 2024 text schedules the remaining disbursement through the end of FY 2025-26. An extension, if any, was not verified on 2 December 2026.",
+            "te": "సెప్టెంబర్ 2024 పాఠం మిగిలిన పంపిణీని 2025-26 ఆర్థిక సంవత్సరం చివరి వరకు పెట్టింది. పొడిగింపు ఉంటే అది 2 డిసెంబర్ 2026న ధృవీకరించలేదు."
+          },
+          "status": "unverified",
+          "sourceTitle": "AIF Revised Scheme Guidelines, September 2024, paragraph 4",
+          "sourceUrl": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf",
+          "lastVerified": "2026-12-02"
+        }
+      ],
+      "eligibility": [
+        {
+          "id": "aif-who",
+          "text": {
+            "en": "The borrower is a PACS, marketing cooperative, FPO, SHG, farmer, JLG, multipurpose cooperative, agri-entrepreneur, startup, Central or State agency, local-body PPP project, APMC (including fisheries markets), or a national or state federation of cooperatives, FPOs or SHGs.",
+            "te": "రుణగ్రహీత PACS, మార్కెటింగ్ సహకార సంఘం, FPO, SHG, రైతు, JLG, బహుళార్థక సహకార సంఘం, వ్యవసాయ వ్యాపారవేత్త, స్టార్టప్, కేంద్ర లేదా రాష్ట్ర సంస్థ, స్థానిక సంస్థ PPP, APMC (మత్స్య మార్కెట్లతో సహా), లేదా సహకార సంఘాలు, FPOలు లేదా SHGల సమాఖ్య."
+          }
+        },
+        {
+          "id": "aif-pacs-pref",
+          "text": {
+            "en": "Digitised PACS are to be given preference. This is a preference, not an exclusive condition.",
+            "te": "డిజిటైజ్ అయిన PACSలకు ప్రాధాన్యం. ఇది ప్రాధాన్యం మాత్రమే, ఏకైక షరతు కాదు."
+          }
+        },
+        {
+          "id": "aif-lender",
+          "text": {
+            "en": "The loan is from a scheduled commercial bank, scheduled cooperative bank, RRB, small finance bank, NBFC or NCDC that has signed the scheme MoU.",
+            "te": "రుణం పథకం MoUపై సంతకం చేసిన షెడ్యూల్డ్ వాణిజ్య బ్యాంకు, షెడ్యూల్డ్ సహకార బ్యాంకు, RRB, స్మాల్ ఫైనాన్స్ బ్యాంకు, NBFC లేదా NCDC నుండి."
+          }
+        },
+        {
+          "id": "aif-no-standalone-secondary",
+          "text": {
+            "en": "Standalone secondary processing is not eligible. Integrated primary and secondary processing is eligible only for the activities in Table 1 of the September 2024 guidelines.",
+            "te": "విడిగా ఉన్న ద్వితీయ ప్రాసెసింగ్ అర్హం కాదు. ప్రాథమిక మరియు ద్వితీయ ప్రాసెసింగ్ కలిసి ఉంటే మాత్రమే, సెప్టెంబర్ 2024 మార్గదర్శకాల Table 1లోని కార్యకలాపాలకే."
+          }
+        },
+        {
+          "id": "aif-vehicles",
+          "text": {
+            "en": "Logistics facilities, including non-refrigerated vehicles, and tractors are not eligible for individuals and farmers.",
+            "te": "రెఫ్రిజిరేటర్ లేని వాహనాలతో సహా లాజిస్టిక్స్ సదుపాయాలు మరియు ట్రాక్టర్లు వ్యక్తులు మరియు రైతులకు అర్హం కావు."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "aif-doc-portal",
+          "status": "stated",
+          "text": {
+            "en": "Application on the AIF online platform, for a project the guideline treats as viable post-harvest infrastructure or a viable farming asset.",
+            "te": "AIF ఆన్‌లైన్ వేదికపై దరఖాస్తు. ప్రాజెక్టు మార్గదర్శకంలోని పోస్ట్ హార్వెస్ట్ మౌలిక సదుపాయం లేదా ఆచరణీయ వ్యవసాయ ఆస్తి అయి ఉండాలి."
+          }
+        },
+        {
+          "id": "aif-doc-aadhaar",
+          "status": "stated",
+          "text": {
+            "en": "Disbursement into an Aadhaar-linked bank account. Created assets are geo-tagged.",
+            "te": "ఆధార్‌తో అనుసంధానమైన బ్యాంకు ఖాతాలో పంపిణీ. సృష్టించిన ఆస్తులు జియో-ట్యాగ్ చేయబడతాయి."
+          }
+        },
+        {
+          "id": "aif-doc-lender",
+          "status": "confirm",
+          "text": {
+            "en": "The lender's own KYC, title, quotation and appraisal set. The guideline leaves borrower selection to the lending institution with NABARD and the monitoring committees. There is no single national document checklist in the September 2024 text.",
+            "te": "రుణదాత సొంత KYC, హక్కు పత్రాలు, కొటేషన్లు మరియు అప్రైజల్. సెప్టెంబర్ 2024 పాఠంలో ఒకే జాతీయ పత్రాల జాబితా లేదు. బ్యాంకు మరియు పోర్టల్ జాబితాను ధృవీకరించండి."
+          }
+        }
+      ],
+      "projectTypes": [
+        {
+          "id": "warehouse",
+          "name": {
+            "en": "Warehouse and silos",
+            "te": "గిడ్డంగి మరియు సైలోలు"
+          },
+          "blurb": {
+            "en": "Eligible post-harvest project. Technical dimensions are not fixed by the AIF guideline; use the warehouse norms under NABARD / AMI as a separate check.",
+            "te": "అర్హమైన పోస్ట్ హార్వెస్ట్ ప్రాజెక్టు. AIF మార్గదర్శకం కొలతలు నిర్ణయించదు. నాబార్డ్ / AMI గిడ్డంగి ప్రమాణాలను విడిగా చూడండి."
+          },
+          "calculator": {
+            "type": "aif-interest",
+            "constants": {
+              "subventionRate": 0.03,
+              "subventionCapInr": 20000000,
+              "maxYears": 7,
+              "maxMoratoriumYears": 2,
+              "minPromoterShare": 0.1,
+              "lendingCapRate": 0.09
+            }
+          },
+          "eligibility": [
+            {
+              "id": "aif-wh-eligible",
+              "text": {
+                "en": "Warehouse and silos are named eligible post-harvest management projects.",
+                "te": "గిడ్డంగి మరియు సైలోలు పేరుపెట్టిన అర్హ పోస్ట్ హార్వెస్ట్ ప్రాజెక్టులు."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "aif-wh-no-dimension",
+              "parameter": {
+                "en": "Warehouse dimensions inside the AIF guideline",
+                "te": "AIF మార్గదర్శకంలో గిడ్డంగి కొలతలు"
+              },
+              "value": null,
+              "unit": {
+                "en": "",
+                "te": ""
+              },
+              "applicability": {
+                "en": "The AIF guideline names warehouses as eligible. It does not publish plinth, height or stack dimensions. Those figures, where published, are recorded under the NABARD / AMI warehouse check.",
+                "te": "AIF మార్గదర్శకం గిడ్డంగులను అర్హమని పేర్కొంటుంది. ప్లింత్, ఎత్తు లేదా స్టాక్ కొలతలు ప్రచురించదు. అవి నాబార్డ్ / AMI తనిఖీలో ఉన్నాయి."
+              },
+              "status": "unverified",
+              "sourceTitle": "AIF Revised Scheme Guidelines, September 2024, eligible projects",
+              "sourceUrl": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "cold-store",
+          "name": {
+            "en": "Cold store and cold chain",
+            "te": "కోల్డ్ స్టోర్ మరియు కోల్డ్ చైన్"
+          },
+          "blurb": {
+            "en": "Eligible under AIF for interest subvention. Per-MT cost norms and subsidy percents, if any, come from MIDH or AMI, not from AIF.",
+            "te": "వడ్డీ రాయితీకి AIF కింద అర్హం. టన్నుకు ఖర్చు ప్రమాణాలు మరియు సబ్సిడీ శాతాలు MIDH లేదా AMI నుండి, AIF నుండి కాదు."
+          },
+          "calculator": {
+            "type": "aif-interest",
+            "constants": {
+              "subventionRate": 0.03,
+              "subventionCapInr": 20000000,
+              "maxYears": 7,
+              "maxMoratoriumYears": 2,
+              "minPromoterShare": 0.1,
+              "lendingCapRate": 0.09
+            }
+          },
+          "eligibility": [
+            {
+              "id": "aif-cs-eligible",
+              "text": {
+                "en": "Cold stores and cold chain are named eligible post-harvest projects. Reefer vans and insulated vehicles are named logistic facilities. Convergence with MIDH or AMI is allowed, with the 10% own-contribution rule still applying.",
+                "te": "కోల్డ్ స్టోర్లు మరియు కోల్డ్ చైన్ పేరుపెట్టిన అర్హ ప్రాజెక్టులు. రీఫర్ వ్యాన్లు మరియు ఇన్సులేటెడ్ వాహనాలు లాజిస్టిక్ సదుపాయాలు. MIDH లేదా AMIతో కన్వర్జెన్స్ సాధ్యం. 10% సొంత వాటా నియమం అలాగే ఉంటుంది."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": []
+        },
+        {
+          "id": "primary",
+          "name": {
+            "en": "Primary processing",
+            "te": "ప్రాథమిక ప్రాసెసింగ్"
+          },
+          "blurb": {
+            "en": "Illustrative crop activities from Table 1. The table says it is illustrative, not exhaustive. Standalone secondary processing is out.",
+            "te": "Table 1 నుండి ఉదాహరణ పంట కార్యకలాపాలు. పట్టిక వివరణాత్మకమే, పూర్తి జాబితా కాదు. విడిగా ఉన్న ద్వితీయ ప్రాసెసింగ్ అర్హం కాదు."
+          },
+          "calculator": {
+            "type": "aif-interest",
+            "constants": {
+              "subventionRate": 0.03,
+              "subventionCapInr": 20000000,
+              "maxYears": 7,
+              "maxMoratoriumYears": 2,
+              "minPromoterShare": 0.1,
+              "lendingCapRate": 0.09
+            }
+          },
+          "eligibility": [
+            {
+              "id": "aif-fv",
+              "text": {
+                "en": "Fruits and vegetables — eligible primary activities in Table 1 include washing, cleaning, drying, sorting, grading, freezing (IQF and blast), blanching for primary processing, cooling, waxing, conditioning, pack house, cold store, ripening chamber, reefer van and packaging. Alcoholic beverage making is ineligible.",
+                "te": "పండ్లు మరియు కూరగాయలు — Table 1లో కడగడం, శుభ్రపరచడం, ఆరబెట్టడం, సార్టింగ్, గ్రేడింగ్, ఫ్రీజింగ్ (IQF మరియు బ్లాస్ట్), బ్లాంచింగ్, కూలింగ్, వాక్సింగ్, కండిషనింగ్, ప్యాక్ హౌస్, కోల్డ్ స్టోర్, రైపెనింగ్ చాంబర్, రీఫర్ వ్యాన్ మరియు ప్యాకేజింగ్ అర్హం. మద్యం తయారీ అర్హం కాదు."
+              }
+            },
+            {
+              "id": "aif-cereals",
+              "text": {
+                "en": "Cereals and millets — eligible primary activities include cleaning, de-stoning, sorting and grading, hulling, milling (flour, maida, sooji, daliya), pounding, grinding, tempering, parboiling, soaking, drying, sieving, irradiation, packaging, flaking and storage. Malting and alcoholic beverage making are ineligible.",
+                "te": "ధాన్యాలు మరియు చిరుధాన్యాలు — శుభ్రపరచడం, రాయి తీయడం, సార్టింగ్ మరియు గ్రేడింగ్, హల్లింగ్, మిల్లింగ్ (పిండి, మైదా, సూజీ, దాలియా), దంచడం, పొడి చేయడం, టెంపరింగ్, పరబాయిలింగ్, నానబెట్టడం, ఆరబెట్టడం, జల్లెడ, ఇర్రేడియేషన్, ప్యాకేజింగ్, ఫ్లేకింగ్ మరియు నిల్వ అర్హం. మాల్టింగ్ మరియు మద్యం తయారీ అర్హం కావు."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "aif-table1-note",
+              "parameter": {
+                "en": "Crop-wise eligible activities",
+                "te": "పంటల వారీగా అర్హ కార్యకలాపాలు"
+              },
+              "value": "Table 1 of the September 2024 guidelines",
+              "unit": {
+                "en": "illustrative, not exhaustive",
+                "te": "ఉదాహరణ మాత్రమే, పూర్తి జాబితా కాదు"
+              },
+              "applicability": {
+                "en": "Oilseeds, pulses, spices, cotton, sugarcane, coconut, tea, coffee, nuts, herbs, bamboo, fodder, tubers and arecanut each have their own eligible and ineligible columns. Read Table 1 before treating a product as eligible.",
+                "te": "నూనెగింజలు, పప్పులు, సుగంధ ద్రవ్యాలు, పత్తి, చెరకు, కొబ్బరి, తేయాకు, కాఫీ, గింజలు, మూలికలు, వెదురు, మేత, దుంపలు మరియు అరెకనట్‌కు వేర్వేరు అర్హ మరియు అనర్హ నిలువు వరుసలు ఉన్నాయి. ఉత్పత్తిని అర్హమని భావించే ముందు Table 1 చదవండి."
+              },
+              "status": "verified",
+              "sourceTitle": "AIF Revised Scheme Guidelines, September 2024, Table 1",
+              "sourceUrl": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "chc",
+          "name": {
+            "en": "Custom hiring centre",
+            "te": "కస్టమ్ హైరింగ్ సెంటర్"
+          },
+          "blurb": {
+            "en": "Farm machinery and implements. The guideline sets a minimum count of machines.",
+            "te": "వ్యవసాయ యంత్రాలు మరియు పనిముట్లు. మార్గదర్శకం కనిష్ఠ యంత్రాల సంఖ్య పెడుతుంది."
+          },
+          "calculator": {
+            "type": "aif-interest",
+            "constants": {
+              "subventionRate": 0.03,
+              "subventionCapInr": 20000000,
+              "maxYears": 7,
+              "maxMoratoriumYears": 2,
+              "minPromoterShare": 0.1,
+              "lendingCapRate": 0.09
+            }
+          },
+          "eligibility": [
+            {
+              "id": "aif-chc-four",
+              "text": {
+                "en": "A custom hiring centre of farm machinery or implements is eligible when it has a minimum of 4 in quantity.",
+                "te": "వ్యవసాయ యంత్రాల లేదా పనిముట్ల కస్టమ్ హైరింగ్ సెంటర్ కనీసం 4 సంఖ్య ఉంటే అర్హం."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "aif-chc-min",
+              "parameter": {
+                "en": "Minimum machines or implements",
+                "te": "కనిష్ఠ యంత్రాలు లేదా పనిముట్లు"
+              },
+              "value": "4",
+              "unit": {
+                "en": "number",
+                "te": "సంఖ్య"
+              },
+              "applicability": {
+                "en": "Custom hiring centre.",
+                "te": "కస్టమ్ హైరింగ్ సెంటర్."
+              },
+              "status": "verified",
+              "sourceTitle": "AIF Revised Scheme Guidelines, September 2024, viable farming assets",
+              "sourceUrl": "https://static.investindia.gov.in/s3fs-public/2024-12/finalschemeguidelinesaif.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pmfme",
+      "abbr": "PMFME",
+      "name": {
+        "en": "PM Formalisation of Micro Food Processing Enterprises",
+        "te": "సూక్ష్మ ఆహార ప్రాసెసింగ్ సంస్థల లాంఛనీకరణ (PMFME)"
+      },
+      "ministry": {
+        "en": "Ministry of Food Processing Industries",
+        "te": "ఆహార ప్రాసెసింగ్ పరిశ్రమల మంత్రిత్వ శాఖ"
+      },
+      "portal": "https://pmfme.mofpi.gov.in/",
+      "guideline": {
+        "title": "Scheme page read with the 29 June 2020 guidelines and the 18 May 2022 modification",
+        "url": "https://www.mofpi.gov.in/schemes/pmfme"
+      },
+      "headline": {
+        "en": "Credit-linked 35% capital subsidy. Ceiling ₹10 lakh for a unit, ₹3 crore for common infrastructure.",
+        "te": "రుణంతో ముడిపడిన 35% మూలధన సబ్సిడీ. యూనిట్‌కు ₹10 లక్షలు, ఉమ్మడి మౌలిక సదుపాయానికి ₹3 కోట్లు."
+      },
+      "summary": {
+        "en": "Support for new or upgraded micro food processing units, groups and shared facilities. The May 2022 modification removed the minimum education bar and, for common infrastructure, the old turnover and experience preconditions.",
+        "te": "కొత్త లేదా అప్‌గ్రేడ్ చేసిన సూక్ష్మ ఆహార ప్రాసెసింగ్ యూనిట్లు, గుంపులు మరియు ఉమ్మడి సదుపాయాలకు సహాయం. మే 2022 సవరణ విద్యా అర్హతను, ఉమ్మడి మౌలిక సదుపాయానికి పాత టర్నోవర్ మరియు అనుభవ షరతులను తీసివేసింది."
+      },
+      "window": {
+        "en": "The 2020 guidelines described a five-year outlay. Whether applications are still open should be confirmed on the PMFME portal. This review did not verify a later closure or extension order.",
+        "te": "2020 మార్గదర్శకాలు ఐదేళ్ల కేటాయింపును చెప్పాయి. దరఖాస్తులు ఇంకా తెరిచి ఉన్నాయా అనేది PMFME పోర్టల్‌లో ధృవీకరించండి. తర్వాతి ముగింపు లేదా పొడిగింపు ఆదేశం ఈ సమీక్షలో ధృవీకరించలేదు."
+      },
+      "norms": [
+        {
+          "id": "pmfme-rate",
+          "parameter": {
+            "en": "Credit-linked capital subsidy",
+            "te": "రుణంతో ముడిపడిన మూలధన సబ్సిడీ"
+          },
+          "value": "35",
+          "unit": {
+            "en": "% of eligible project cost",
+            "te": "% అర్హ ప్రాజెక్టు వ్యయం"
+          },
+          "applicability": {
+            "en": "Individual units, groups and common infrastructure. No subsidy on working capital.",
+            "te": "వ్యక్తిగత యూనిట్లు, గుంపులు మరియు ఉమ్మడి మౌలిక సదుపాయాలు. నిర్వహణ మూలధనంపై సబ్సిడీ లేదు."
+          },
+          "status": "verified",
+          "sourceTitle": "MoFPI PMFME scheme page",
+          "sourceUrl": "https://www.mofpi.gov.in/schemes/pmfme",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "pmfme-eligible-cost",
+          "parameter": {
+            "en": "What counts in eligible project cost",
+            "te": "అర్హ ప్రాజెక్టు వ్యయంలో ఏమి లెక్క"
+          },
+          "value": "Plant and machinery plus technical civil work",
+          "unit": {
+            "en": "land, rental and lease of a workshed excluded",
+            "te": "భూమి, అద్దె మరియు వర్క్‌షెడ్ లీజు మినహాయింపు"
+          },
+          "applicability": {
+            "en": "Technical civil work must not be more than 30% of the eligible project cost.",
+            "te": "సాంకేతిక సివిల్ పని అర్హ ప్రాజెక్టు వ్యయంలో 30% కంటే ఎక్కువ కాకూడదు."
+          },
+          "status": "verified",
+          "sourceTitle": "MoFPI PMFME scheme page; 18 May 2022 modification",
+          "sourceUrl": "https://www.mofpi.gov.in/schemes/pmfme",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "pmfme-contribution",
+          "parameter": {
+            "en": "Beneficiary contribution",
+            "te": "లబ్ధిదారు వాటా"
+          },
+          "value": "10",
+          "unit": {
+            "en": "% of project cost, minimum; balance as bank loan",
+            "te": "% ప్రాజెక్టు వ్యయం, కనిష్ఠం; మిగతా బ్యాంకు రుణం"
+          },
+          "applicability": {
+            "en": "The same 10% minimum is stated for individual units and for common infrastructure.",
+            "te": "వ్యక్తిగత యూనిట్లు మరియు ఉమ్మడి మౌలిక సదుపాయం రెండింటికీ 10% కనిష్ఠం పేర్కొనబడింది."
+          },
+          "status": "verified",
+          "sourceTitle": "MoFPI PMFME scheme page",
+          "sourceUrl": "https://www.mofpi.gov.in/schemes/pmfme",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "pmfme-msme-thresholds",
+          "parameter": {
+            "en": "Investment and turnover ceiling that defines a micro enterprise",
+            "te": "సూక్ష్మ సంస్థను నిర్వచించే పెట్టుబడి మరియు టర్నోవర్ పరిమితి"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "The scheme uses the micro-enterprise category. The rupee thresholds sit in the MSME notification, which has been revised more than once. This review did not lock a rupee pair from the PMFME guideline itself.",
+            "te": "పథకం సూక్ష్మ సంస్థ వర్గాన్ని వాడుతుంది. రూపాయి పరిమితులు MSME నోటిఫికేషన్‌లో ఉన్నాయి, అవి ఒకటికంటే ఎక్కువసార్లు మారాయి. PMFME మార్గదర్శకం నుండి ఈ సమీక్ష ఒక రూపాయి జంటను నిర్ణయించలేదు."
+          },
+          "status": "unverified",
+          "sourceTitle": "PMFME Scheme Guidelines, 29 June 2020",
+          "sourceUrl": "https://pmfme.mofpi.gov.in/pmfme/assets/PDF/Scheme%20Guidelines/SchemeGuidelines-English.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "pmfme-annexure",
+          "parameter": {
+            "en": "Ineligible food-processing activities (Annexure-I)",
+            "te": "అనర్హ ఆహార ప్రాసెసింగ్ కార్యకలాపాలు (Annexure-I)"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "The 18 May 2022 modification says the activities in its Annexure-I are not eligible. That annexure was not transcribed into this file. Open the OM before treating a product as eligible.",
+            "te": "18 మే 2022 సవరణ Annexure-Iలోని కార్యకలాపాలు అర్హం కావని చెబుతుంది. ఆ అనుబంధం ఈ ఫైలులో లేదు. ఉత్పత్తిని అర్హమని భావించే ముందు OM తెరవండి."
+          },
+          "status": "unverified",
+          "sourceTitle": "OM dated 18 May 2022 on PMFME individual and group components",
+          "sourceUrl": "https://pmfme.mofpi.gov.in/newsletters/docs/OM-Modification%20in%20the%20guidelines%20of%20Individual%20Micro%20Enterprises%20and%20Group%20category%20components%20of%20PMFME.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "pmfme-release-timing",
+          "parameter": {
+            "en": "When the credit-linked subsidy is released to the bank",
+            "te": "రుణంతో ముడిపడిన సబ్సిడీ బ్యాంకుకు ఎప్పుడు విడుదల"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "The guideline says the grant is credit-linked and is transferred to the lending bank after loan sanction. The instalment or lock-in rule was not verified from a current SOP in this review.",
+            "te": "మార్గదర్శకం గ్రాంట్ రుణంతో ముడిపడి ఉంటుందని, రుణ మంజూరు తర్వాత రుణదాత బ్యాంకుకు బదిలీ అవుతుందని చెబుతుంది. వాయిదా లేదా లాక్-ఇన్ నియమం ఈ సమీక్షలో ప్రస్తుత SOP నుండి ధృవీకరించలేదు."
+          },
+          "status": "unverified",
+          "sourceTitle": "PMFME Scheme Guidelines, 29 June 2020, paragraph 13",
+          "sourceUrl": "https://pmfme.mofpi.gov.in/pmfme/assets/PDF/Scheme%20Guidelines/SchemeGuidelines-English.pdf",
+          "lastVerified": "2026-12-02"
+        }
+      ],
+      "eligibility": [
+        {
+          "id": "pmfme-age",
+          "text": {
+            "en": "An individual applicant must be above 18. The 18 May 2022 modification says no minimum educational qualification is required. The 2020 guideline had asked for a Class VIII pass; that condition was superseded.",
+            "te": "వ్యక్తిగత దరఖాస్తుదారు 18 ఏళ్లు పైబడి ఉండాలి. 18 మే 2022 సవరణ కనిష్ఠ విద్యా అర్హత అవసరం లేదని చెబుతుంది. 2020 మార్గదర్శకంలోని ఎనిమిదో తరగతి షరతు రద్దయింది."
+          }
+        },
+        {
+          "id": "pmfme-who",
+          "text": {
+            "en": "Individuals, proprietorships, partnerships, FPOs, NGOs, cooperatives, SHGs and private limited companies that have or propose a micro food processing unit can apply for the individual component.",
+            "te": "సూక్ష్మ ఆహార ప్రాసెసింగ్ యూనిట్ ఉన్న లేదా ప్రతిపాదించే వ్యక్తులు, ప్రొప్రైటర్‌షిప్, భాగస్వామ్యం, FPO, NGO, సహకార సంఘం, SHG మరియు ప్రైవేట్ లిమిటెడ్ కంపెనీలు వ్యక్తిగత భాగానికి దరఖాస్తు చేయవచ్చు."
+          }
+        },
+        {
+          "id": "pmfme-odop",
+          "text": {
+            "en": "An enterprise in the district ODOP product is preferred. Other micro food enterprises can also be considered, except activities in Annexure-I of the May 2022 modification.",
+            "te": "జిల్లా ODOP ఉత్పత్తి సంస్థకు ప్రాధాన్యం. Annexure-Iలోని కార్యకలాపాలు తప్ప ఇతర సూక్ష్మ ఆహార సంస్థలను కూడా పరిగణించవచ్చు."
+          }
+        },
+        {
+          "id": "pmfme-other-loans",
+          "text": {
+            "en": "An applicant who already has a loan under another subsidy-linked scheme can still take a bank loan under PMFME. Interest subvention and top-up convergence are allowed. Working capital carries no subsidy.",
+            "te": "ఇతర సబ్సిడీ పథకంలో రుణం ఉన్నవారు కూడా PMFME కింద బ్యాంకు రుణం తీసుకోవచ్చు. వడ్డీ రాయితీ మరియు టాప్-అప్ కన్వర్జెన్స్ అనుమతి. నిర్వహణ మూలధనంపై సబ్సిడీ లేదు."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "pmfme-doc-dpr",
+          "status": "stated",
+          "text": {
+            "en": "A DPR with project details that match the economics of the place, sent to the bank with basic KYC.",
+            "te": "ఆ ప్రదేశపు ఆర్థికతకు సరిపోయే ప్రాజెక్టు వివరాలతో DPR, ప్రాథమిక KYCతో బ్యాంకుకు పంపాలి."
+          }
+        },
+        {
+          "id": "pmfme-doc-land",
+          "status": "stated",
+          "text": {
+            "en": "Lease or ownership documents for the land or workshed where the unit or machinery will be set up, plus registration and the government clearances the bank requires.",
+            "te": "యూనిట్ లేదా యంత్రాలు ఏర్పాటు చేసే భూమి లేదా వర్క్‌షెడ్ లీజు లేదా యాజమాన్య పత్రాలు, నమోదు మరియు బ్యాంకు అడిగే ప్రభుత్వ అనుమతులు."
+          }
+        },
+        {
+          "id": "pmfme-doc-portal",
+          "status": "stated",
+          "text": {
+            "en": "Individual and common-infrastructure applications are filed on the online MIS portal.",
+            "te": "వ్యక్తిగత మరియు ఉమ్మడి మౌలిక సదుపాయ దరఖాస్తులు ఆన్‌లైన్ MIS పోర్టల్‌లో దాఖలు చేయాలి."
+          }
+        }
+      ],
+      "projectTypes": [
+        {
+          "id": "individual",
+          "name": {
+            "en": "Individual micro unit",
+            "te": "వ్యక్తిగత సూక్ష్మ యూనిట్"
+          },
+          "blurb": {
+            "en": "New unit or upgradation. Subsidy ceiling ₹10 lakh.",
+            "te": "కొత్త యూనిట్ లేదా అప్‌గ్రేడేషన్. సబ్సిడీ పరిమితి ₹10 లక్షలు."
+          },
+          "calculator": {
+            "type": "pmfme-subsidy",
+            "constants": {
+              "subsidyRate": 0.35,
+              "subsidyCapInr": 1000000,
+              "civilShareCap": 0.3,
+              "minPromoterShare": 0.1
+            }
+          },
+          "eligibility": [
+            {
+              "id": "pmfme-ind-new",
+              "text": {
+                "en": "Both a new micro food processing enterprise and upgradation of an existing one are covered. Existing units under stress that the bank is willing to restructure are also eligible for upgradation.",
+                "te": "కొత్త సూక్ష్మ ఆహార ప్రాసెసింగ్ సంస్థ మరియు ఉన్న దాని అప్‌గ్రేడేషన్ రెండూ కవర్. బ్యాంకు పునర్‌వ్యవస్థీకరించే ఒత్తిడిలో ఉన్న యూనిట్లు కూడా అప్‌గ్రేడేషన్‌కు అర్హం."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "pmfme-ind-cap",
+              "parameter": {
+                "en": "Subsidy ceiling, individual unit",
+                "te": "సబ్సిడీ పరిమితి, వ్యక్తిగత యూనిట్"
+              },
+              "value": "10 lakh",
+              "unit": {
+                "en": "₹ per unit",
+                "te": "₹ యూనిట్‌కు"
+              },
+              "applicability": {
+                "en": "35% of eligible project cost, subject to this ceiling.",
+                "te": "అర్హ ప్రాజెక్టు వ్యయంలో 35%, ఈ పరిమితికి లోబడి."
+              },
+              "status": "verified",
+              "sourceTitle": "MoFPI PMFME scheme page",
+              "sourceUrl": "https://www.mofpi.gov.in/schemes/pmfme",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "common",
+          "name": {
+            "en": "Common infrastructure and groups",
+            "te": "ఉమ్మడి మౌలిక సదుపాయం మరియు గుంపులు"
+          },
+          "blurb": {
+            "en": "FPOs, FPCs, cooperatives, SHG federations and government agencies. Ceiling ₹3 crore.",
+            "te": "FPO, FPC, సహకార సంఘాలు, SHG సమాఖ్యలు మరియు ప్రభుత్వ సంస్థలు. పరిమితి ₹3 కోట్లు."
+          },
+          "calculator": {
+            "type": "pmfme-subsidy",
+            "constants": {
+              "subsidyRate": 0.35,
+              "subsidyCapInr": 30000000,
+              "civilShareCap": 0.3,
+              "minPromoterShare": 0.1
+            }
+          },
+          "eligibility": [
+            {
+              "id": "pmfme-common-who",
+              "text": {
+                "en": "FPOs, FPCs, cooperatives, SHGs and their federations, and government agencies that have or propose a food processing line with common infrastructure, a value chain or an incubation centre.",
+                "te": "ఆహార ప్రాసెసింగ్ లైన్‌తో ఉమ్మడి మౌలిక సదుపాయం, విలువ గొలుసు లేదా ఇంక్యుబేషన్ కేంద్రం ఉన్న లేదా ప్రతిపాదించే FPO, FPC, సహకార సంఘాలు, SHGలు మరియు వాటి సమాఖ్యలు, ప్రభుత్వ సంస్థలు."
+              }
+            },
+            {
+              "id": "pmfme-common-nocon",
+              "text": {
+                "en": "The current scheme page states there is no precondition of minimum turnover or experience. The 2020 guideline had required ₹1 crore turnover and 3 years' experience for cooperatives and FPOs; treat that older bar as superseded for this component.",
+                "te": "ప్రస్తుత పథక పేజీ కనిష్ఠ టర్నోవర్ లేదా అనుభవ షరతు లేదని చెబుతుంది. 2020 మార్గదర్శకంలో సహకార సంఘాలు మరియు FPOలకు ₹1 కోటి టర్నోవర్ మరియు 3 సంవత్సరాల అనుభవం ఉండేది. ఈ భాగానికి ఆ పాత షరతు రద్దయినట్లు భావించండి."
+              }
+            },
+            {
+              "id": "pmfme-common-hire",
+              "text": {
+                "en": "A substantial part of the assisted common infrastructure and processing line should be available for other units and the public to hire.",
+                "te": "సహాయం పొందిన ఉమ్మడి మౌలిక సదుపాయం మరియు ప్రాసెసింగ్ లైన్‌లో గణనీయమైన భాగం ఇతర యూనిట్లు మరియు ప్రజలు అద్దెకు వాడుకోగలగాలి."
+              }
+            },
+            {
+              "id": "pmfme-common-bank",
+              "text": {
+                "en": "Before applying on the portal, the organisation needs in-principle approval from the lending bank for the loan in its means of finance.",
+                "te": "పోర్టల్‌లో దరఖాస్తు చేసే ముందు, నిధుల ఏర్పాటులోని రుణానికి రుణదాత బ్యాంకు సూత్రపరమైన ఆమోదం అవసరం."
+              }
+            }
+          ],
+          "documents": [
+            {
+              "id": "pmfme-doc-inprinciple",
+              "status": "stated",
+              "text": {
+                "en": "In-principle approval from the lending bank, before the portal application.",
+                "te": "పోర్టల్ దరఖాస్తుకు ముందు రుణదాత బ్యాంకు సూత్రపరమైన ఆమోదం."
+              }
+            }
+          ],
+          "norms": [
+            {
+              "id": "pmfme-common-cap",
+              "parameter": {
+                "en": "Subsidy ceiling, common infrastructure",
+                "te": "సబ్సిడీ పరిమితి, ఉమ్మడి మౌలిక సదుపాయం"
+              },
+              "value": "3 crore",
+              "unit": {
+                "en": "₹ per unit",
+                "te": "₹ యూనిట్‌కు"
+              },
+              "applicability": {
+                "en": "35% of eligible project cost, subject to this ceiling.",
+                "te": "అర్హ ప్రాజెక్టు వ్యయంలో 35%, ఈ పరిమితికి లోబడి."
+              },
+              "status": "verified",
+              "sourceTitle": "MoFPI PMFME scheme page",
+              "sourceUrl": "https://www.mofpi.gov.in/schemes/pmfme",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "seed",
+          "name": {
+            "en": "SHG seed capital",
+            "te": "SHG సీడ్ క్యాపిటల్"
+          },
+          "blurb": {
+            "en": "Grant to the SHG federation, then a loan onward to members who already process food.",
+            "te": "SHG సమాఖ్యకు గ్రాంట్, తర్వాత ఇప్పటికే ఆహారం ప్రాసెస్ చేసే సభ్యులకు రుణం."
+          },
+          "calculator": {
+            "type": "pmfme-seed",
+            "constants": {
+              "perMemberInr": 40000,
+              "perShgCapInr": 400000
+            }
+          },
+          "eligibility": [
+            {
+              "id": "pmfme-seed-who",
+              "text": {
+                "en": "Only SHG members presently engaged in food processing. The member must commit to use the amount for working capital and small tools. Priority for ODOP.",
+                "te": "ప్రస్తుతం ఆహార ప్రాసెసింగ్‌లో ఉన్న SHG సభ్యులకే. నిర్వహణ మూలధనం మరియు చిన్న పనిముట్లకు వాడతానని సభ్యుడు హామీ ఇవ్వాలి. ODOPకు ప్రాధాన్యం."
+              }
+            },
+            {
+              "id": "pmfme-seed-route",
+              "text": {
+                "en": "The grant goes to the SHG federation. The federation extends it as a loan to members through the SHG, to be repaid to the SHG.",
+                "te": "గ్రాంట్ SHG సమాఖ్యకు వెళ్తుంది. సమాఖ్య దానిని SHG ద్వారా సభ్యులకు రుణంగా ఇస్తుంది. SHGకు తిరిగి చెల్లించాలి."
+              }
+            },
+            {
+              "id": "pmfme-seed-details",
+              "text": {
+                "en": "Before release, the federation collects, for each member, the product processed, other activities, annual turnover, and the source of raw material and marketing.",
+                "te": "విడుదలకు ముందు సమాఖ్య ప్రతి సభ్యుని ఉత్పత్తి, ఇతర కార్యకలాపాలు, వార్షిక టర్నోవర్, ముడి సరుకు మూలం మరియు మార్కెటింగ్ వివరాలు సేకరిస్తుంది."
+              }
+            }
+          ],
+          "documents": [
+            {
+              "id": "pmfme-seed-docs",
+              "status": "stated",
+              "text": {
+                "en": "For the DAY-NULM convergence route, the September 2021 SOP asks for completed Forms I and II, a declaration signed by SHG office bearers, a photograph of the enterprise and products, a bank passbook copy, and FSSAI and GST certificates if available.",
+                "te": "DAY-NULM కన్వర్జెన్స్ మార్గంలో సెప్టెంబర్ 2021 SOP ఫారం I మరియు II, SHG కార్యనిర్వాహకుల సంతకంతో ప్రకటన, సంస్థ మరియు ఉత్పత్తుల ఫోటో, బ్యాంకు పాస్‌బుక్, ఉంటే FSSAI మరియు GST సర్టిఫికెట్లు అడుగుతుంది."
+              }
+            }
+          ],
+          "norms": [
+            {
+              "id": "pmfme-seed-member",
+              "parameter": {
+                "en": "Seed capital per SHG member",
+                "te": "SHG సభ్యునికి సీడ్ క్యాపిటల్"
+              },
+              "value": "40000",
+              "unit": {
+                "en": "₹ per member",
+                "te": "₹ సభ్యునికి"
+              },
+              "applicability": {
+                "en": "Working capital and purchase of small tools.",
+                "te": "నిర్వహణ మూలధనం మరియు చిన్న పనిముట్ల కొనుగోలు."
+              },
+              "status": "verified",
+              "sourceTitle": "MoFPI PMFME scheme page, seed capital",
+              "sourceUrl": "https://www.mofpi.gov.in/schemes/pmfme",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "pmfme-seed-shg",
+              "parameter": {
+                "en": "Seed capital ceiling per SHG",
+                "te": "SHGకు సీడ్ క్యాపిటల్ పరిమితి"
+              },
+              "value": "4 lakh",
+              "unit": {
+                "en": "₹ per SHG",
+                "te": "₹ SHGకు"
+              },
+              "applicability": {
+                "en": "Stated on the current MoFPI scheme page as the maximum for one SHG. The June 2020 guideline text that was read states ₹40,000 per member and does not itself print this per-SHG ceiling.",
+                "te": "ప్రస్తుత MoFPI పథక పేజీ ఒక SHGకు గరిష్ఠంగా ఇలా చెబుతుంది. చదివిన జూన్ 2020 మార్గదర్శక పాఠం సభ్యునికి ₹40,000 అని చెబుతుంది, ఈ SHG పరిమితిని అచ్చు వేయలేదు."
+              },
+              "status": "verified",
+              "sourceTitle": "MoFPI PMFME scheme page, seed capital",
+              "sourceUrl": "https://www.mofpi.gov.in/schemes/pmfme",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ahidf",
+      "abbr": "AHIDF",
+      "name": {
+        "en": "Animal Husbandry Infrastructure Development Fund",
+        "te": "పశు సంవర్ధక మౌలిక సదుపాయాల అభివృద్ధి నిధి"
+      },
+      "ministry": {
+        "en": "Department of Animal Husbandry and Dairying",
+        "te": "పశు సంవర్ధక మరియు పాడి శాఖ"
+      },
+      "portal": "https://ahidf.udyamimitra.in/",
+      "guideline": {
+        "title": "Lender SOP (2 November 2022) read with the March 2024 addendum and the scheme FAQ",
+        "url": "https://www.dahd.gov.in/offerings/schemes-and-services/details/animal-husbandry-infrastructure-development-fund-ahidf-cTM1UTMtQWa"
+      },
+      "headline": {
+        "en": "3% interest subvention for up to 8 years. Term loan up to 90% of project cost.",
+        "te": "8 సంవత్సరాల వరకు 3% వడ్డీ రాయితీ. ప్రాజెక్టు వ్యయంలో 90% వరకు టర్మ్ లోన్."
+      },
+      "summary": {
+        "en": "A financing facility for dairy processing, meat processing, feed plants, breed multiplication, animal-waste management, and veterinary vaccine and drug production. The realigned scheme merged the earlier AHIDF with the Dairy Processing and Infrastructure Development Fund.",
+        "te": "పాడి ప్రాసెసింగ్, మాంసం ప్రాసెసింగ్, దాణా ప్లాంట్లు, జాతి వృద్ధి, పశు వ్యర్థ నిర్వహణ మరియు పశు ఔషధ ఉత్పత్తికి రుణ సదుపాయం. పునర్‌రూపకల్పన పాత AHIDFను డెయిరీ ప్రాసెసింగ్ మరియు మౌలిక సదుపాయ అభివృద్ధి నిధితో కలిపింది."
+      },
+      "window": {
+        "en": "The March 2024 addendum says the realigned AHIDF, after the 1 February 2024 Cabinet decision, was to be implemented till 2025-26. New sanctions after 1 April 2024 take 3% subvention. Whether the sanction window was extended beyond 2025-26 was not verified.",
+        "te": "మార్చి 2024 అనుబంధం 1 ఫిబ్రవరి 2024 కేబినెట్ నిర్ణయం తర్వాత పునర్‌రూపకల్పిత AHIDF 2025-26 వరకు అమలు అవుతుందని చెబుతుంది. 1 ఏప్రిల్ 2024 తర్వాత కొత్త మంజూరులకు 3% రాయితీ. 2025-26 తర్వాత కిటికీ పొడిగించారా అనేది ధృవీకరించలేదు."
+      },
+      "norms": [
+        {
+          "id": "ahidf-rate",
+          "parameter": {
+            "en": "Interest subvention",
+            "te": "వడ్డీ రాయితీ"
+          },
+          "value": "3",
+          "unit": {
+            "en": "% per annum",
+            "te": "% ప్రతి సంవత్సరం"
+          },
+          "applicability": {
+            "en": "For all eligible entities under the SOP. New sanctions after 1 April 2024 avail 3% under the realigned scheme. Earlier DIDF sanctions on or before 31 March 2023 continue at 2.5%. Not available while the account is NPA or the borrower is in default. Not available on land, working capital, pre-operative expenses, margin for working capital, interest during construction, purchase of existing infrastructure, old machinery, or a vehicle for personal use.",
+            "te": "SOP కింద అన్ని అర్హ సంస్థలకు. 1 ఏప్రిల్ 2024 తర్వాత కొత్త మంజూరులకు పునర్‌రూపకల్పిత పథకంలో 3%. 31 మార్చి 2023లోపు పాత DIDF మంజూరులు 2.5% కొనసాగుతాయి. ఖాతా NPA అయినప్పుడు లేదా రుణగ్రహీత డిఫాల్ట్‌లో ఉన్నప్పుడు లభించదు. భూమి, నిర్వహణ మూలధనం, ప్రీ-ఆపరేటివ్ ఖర్చులు, నిర్వహణ మూలధన మార్జిన్, నిర్మాణ కాలపు వడ్డీ, ఉన్న మౌలిక సదుపాయం కొనుగోలు, పాత యంత్రాలు లేదా వ్యక్తిగత వాహనంపై లేదు."
+          },
+          "status": "verified",
+          "sourceTitle": "AHIDF lender SOP, 2 November 2022; 5th addendum, March 2024",
+          "sourceUrl": "https://www.dahd.gov.in/static/uploads/2025/07/0e2606409483456d544b6f45ce33541f.pdf",
+          "lastVerified": "2026-12-02",
+          "note": {
+            "en": "The March 2024 addendum is at https://www.dahd.gov.in/static/uploads/2026/10/98009d8bd16b5a19fe8894a8b4ba8641.pdf.",
+            "te": "మార్చి 2024 అనుబంధం DAHD వెబ్‌సైట్‌లో ఉంది."
+          }
+        },
+        {
+          "id": "ahidf-years",
+          "parameter": {
+            "en": "Subvention period",
+            "te": "రాయితీ కాలం"
+          },
+          "value": "8",
+          "unit": {
+            "en": "years from the first disbursement",
+            "te": "మొదటి పంపిణీ నుండి సంవత్సరాలు"
+          },
+          "applicability": {
+            "en": "Subvention is also available on interest charged during the moratorium. It stops for any period the account is NPA.",
+            "te": "మారటోరియం కాలంలో వసూలు చేసే వడ్డీపై కూడా రాయితీ ఉంటుంది. ఖాతా NPAగా ఉన్న కాలానికి ఆగుతుంది."
+          },
+          "status": "verified",
+          "sourceTitle": "AHIDF lender SOP, 2 November 2022, paragraph 7",
+          "sourceUrl": "https://www.dahd.gov.in/static/uploads/2025/07/0e2606409483456d544b6f45ce33541f.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ahidf-loan",
+          "parameter": {
+            "en": "Term loan",
+            "te": "టర్మ్ లోన్"
+          },
+          "value": "90",
+          "unit": {
+            "en": "% of project cost, maximum",
+            "te": "% ప్రాజెక్టు వ్యయం, గరిష్ఠం"
+          },
+          "applicability": {
+            "en": "The loan does not cover working capital, recurring expenditure, or land purchase, lease and hiring. Scheduled banks in the RBI list and NCDC lend from their own resources.",
+            "te": "రుణం నిర్వహణ మూలధనం, పునరావృత ఖర్చు లేదా భూమి కొనుగోలు, లీజు మరియు అద్దెను కవర్ చేయదు. RBI జాబితాలోని షెడ్యూల్డ్ బ్యాంకులు మరియు NCDC తమ వనరుల నుండి ఇస్తాయి."
+          },
+          "status": "verified",
+          "sourceTitle": "AHIDF lender SOP, 2 November 2022, paragraphs 1 and 4",
+          "sourceUrl": "https://www.dahd.gov.in/static/uploads/2025/07/0e2606409483456d544b6f45ce33541f.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ahidf-repay",
+          "parameter": {
+            "en": "Maximum repayment period",
+            "te": "గరిష్ఠ తిరిగి చెల్లింపు కాలం"
+          },
+          "value": "10",
+          "unit": {
+            "en": "years from first disbursement, including up to 2 years' moratorium on principal",
+            "te": "మొదటి పంపిణీ నుండి సంవత్సరాలు, అసలుపై 2 సంవత్సరాల వరకు మారటోరియం కలిపి"
+          },
+          "applicability": {
+            "en": "The bank must keep repayment inside this maximum.",
+            "te": "బ్యాంకు తిరిగి చెల్లింపును ఈ గరిష్ఠ పరిమితిలో ఉంచాలి."
+          },
+          "status": "verified",
+          "sourceTitle": "AHIDF scheme FAQ on the DAHD website",
+          "sourceUrl": "https://www.dahd.gov.in/static/uploads/2025/07/f2a93a472b4c4f13bc0364f1863ae584.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ahidf-rate-cap",
+          "parameter": {
+            "en": "Lending-rate cap for MSME-ceiling projects",
+            "te": "MSME పరిమితిలోని ప్రాజెక్టులకు వడ్డీ పరిమితి"
+          },
+          "value": "EBLR + 200 basis points",
+          "unit": {
+            "en": "maximum; the March 2024 addendum also allows MCLR + 200 basis points",
+            "te": "గరిష్ఠం; మార్చి 2024 అనుబంధం MCLR + 200 బేసిస్ పాయింట్లను కూడా అనుమతిస్తుంది"
+          },
+          "applicability": {
+            "en": "Applies where project cost falls within MSME ceilings. Other projects may be priced at the lender's commercial rate.",
+            "te": "ప్రాజెక్టు వ్యయం MSME పరిమితుల్లో ఉన్నచోట వర్తిస్తుంది. ఇతర ప్రాజెక్టులకు రుణదాత వాణిజ్య వడ్డీ ఉండవచ్చు."
+          },
+          "status": "verified",
+          "sourceTitle": "AHIDF lender SOP, 2 November 2022, paragraph 3; March 2024 addendum clause 9.2",
+          "sourceUrl": "https://www.dahd.gov.in/static/uploads/2025/07/0e2606409483456d544b6f45ce33541f.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ahidf-cg",
+          "parameter": {
+            "en": "Credit guarantee under the Animal Husbandry fund",
+            "te": "పశు సంవర్ధక నిధి కింద క్రెడిట్ గ్యారంటీ"
+          },
+          "value": "25",
+          "unit": {
+            "en": "% of total borrowings",
+            "te": "% మొత్తం రుణాలు"
+          },
+          "applicability": {
+            "en": "For projects within MSME ceilings, through the ₹750 crore Credit Guarantee Fund Trust for Animal Husbandry and Dairying managed by NABSanrakshan. The detailed guarantee guidelines sit with the Trust.",
+            "te": "MSME పరిమితుల్లోని ప్రాజెక్టులకు, NABSanrakshan నిర్వహించే ₹750 కోట్ల పశు సంవర్ధక మరియు పాడి క్రెడిట్ గ్యారంటీ ఫండ్ ట్రస్ట్ ద్వారా. వివరాలు ట్రస్ట్ వద్ద ఉన్నాయి."
+          },
+          "status": "verified",
+          "sourceTitle": "AHIDF lender SOP, 2 November 2022, paragraph 5.1",
+          "sourceUrl": "https://www.dahd.gov.in/static/uploads/2025/07/0e2606409483456d544b6f45ce33541f.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ahidf-cgtmse",
+          "parameter": {
+            "en": "Optional CGTMSE cover stated in the 2022 SOP",
+            "te": "2022 SOPలో పేర్కొన్న ఐచ్ఛిక CGTMSE కవర్"
+          },
+          "value": "85",
+          "unit": {
+            "en": "% of the loan, maximum, for a loan up to ₹2 crore",
+            "te": "% రుణం, గరిష్ఠం, ₹2 కోట్ల వరకు రుణానికి"
+          },
+          "applicability": {
+            "en": "The SOP says eligible units may also use CGTMSE and points to cgtmse.in. CGTMSE revises its own cover. Confirm the percent in force before putting it in a DPR.",
+            "te": "SOP అర్హ యూనిట్లు CGTMSEను కూడా వాడవచ్చని చెప్పి cgtmse.inను సూచిస్తుంది. CGTMSE తన కవర్‌ను మారుస్తుంది. DPRలో పెట్టే ముందు అమలులో ఉన్న శాతాన్ని ధృవీకరించండి."
+          },
+          "status": "verified",
+          "sourceTitle": "AHIDF lender SOP, 2 November 2022, paragraph 5.2",
+          "sourceUrl": "https://www.dahd.gov.in/static/uploads/2025/07/0e2606409483456d544b6f45ce33541f.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ahidf-margin-detail",
+          "parameter": {
+            "en": "Promoter margin above the 10% implied by a 90% loan",
+            "te": "90% రుణం సూచించే 10% కంటే ఎక్కువ ప్రమోటర్ మార్జిన్"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "The SOP says eligible entities arrange margin money as prescribed in the scheme guidelines, and that the loan is up to 90% of project cost. A higher category-wise margin, if the full implementation guideline prescribes one, was not read in this review.",
+            "te": "SOP అర్హ సంస్థలు మార్గదర్శకాల్లో నిర్దేశించిన మార్జిన్ ఏర్పాటు చేయాలని, రుణం ప్రాజెక్టు వ్యయంలో 90% వరకు అని చెబుతుంది. పూర్తి అమలు మార్గదర్శకం వర్గాల వారీగా ఎక్కువ మార్జిన్ పెడితే అది ఈ సమీక్షలో చదవలేదు."
+          },
+          "status": "unverified",
+          "sourceTitle": "AHIDF lender SOP, 2 November 2022",
+          "sourceUrl": "https://www.dahd.gov.in/static/uploads/2025/07/0e2606409483456d544b6f45ce33541f.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ahidf-open",
+          "parameter": {
+            "en": "Whether new AHIDF sanctions are open after 2025-26",
+            "te": "2025-26 తర్వాత కొత్త AHIDF మంజూరులు తెరిచి ఉన్నాయా"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "The March 2024 addendum stops the implementation period at 2025-26. An extension order was not verified on 2 December 2026.",
+            "te": "మార్చి 2024 అనుబంధం అమలు కాలాన్ని 2025-26తో ఆపుతుంది. పొడిగింపు ఆదేశం 2 డిసెంబర్ 2026న ధృవీకరించలేదు."
+          },
+          "status": "unverified",
+          "sourceTitle": "5th addendum to AHIDF guidelines, March 2024",
+          "sourceUrl": "https://www.dahd.gov.in/static/uploads/2026/10/98009d8bd16b5a19fe8894a8b4ba8641.pdf",
+          "lastVerified": "2026-12-02"
+        }
+      ],
+      "eligibility": [
+        {
+          "id": "ahidf-who",
+          "text": {
+            "en": "The FAQ lists FPOs, private companies, individual entrepreneurs, Section 8 companies and MSMEs. The SOP background also names these classes for the approved activities.",
+            "te": "FAQలో FPOలు, ప్రైవేట్ కంపెనీలు, వ్యక్తిగత వ్యవసాయదారులు, సెక్షన్ 8 కంపెనీలు మరియు MSMEలు ఉన్నాయి. SOP నేపథ్యం కూడా ఆమోదిత కార్యకలాపాలకు ఈ తరగతులను పేర్కొంటుంది."
+          }
+        },
+        {
+          "id": "ahidf-route",
+          "text": {
+            "en": "The entity uploads the proposal on ahidf.udyamimitra.in and selects a lender. After sanction, the lender seeks interest-subvention approval. Projects up to ₹50 crore go to the Project Approval Committee chaired by the Joint Secretary.",
+            "te": "సంస్థ ప్రతిపాదనను ahidf.udyamimitra.in‌లో అప్‌లోడ్ చేసి రుణదాతను ఎంచుకుంటుంది. మంజూరు తర్వాత రుణదాత వడ్డీ రాయితీ ఆమోదం కోరతాడు. ₹50 కోట్ల వరకు ప్రాజెక్టులు జాయింట్ సెక్రటరీ అధ్యక్షతన ఉన్న ప్రాజెక్ట్ అప్రూవల్ కమిటీకి వెళ్తాయి."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "ahidf-doc-portal",
+          "status": "stated",
+          "text": {
+            "en": "Complete proposal uploaded on the AHIDF portal, including the DPR. The FAQ says the entity submits the proposal with a complete DPR.",
+            "te": "DPRతో సహా పూర్తి ప్రతిపాదన AHIDF పోర్టల్‌పై అప్‌లోడ్. FAQ సంస్థ పూర్తి DPRతో ప్రతిపాదన సమర్పించాలని చెబుతుంది."
+          }
+        },
+        {
+          "id": "ahidf-doc-list",
+          "status": "confirm",
+          "text": {
+            "en": "The SOP says all documents are uploaded on the portal. It does not print a single checklist of title deeds, quotations and licences. Confirm the live list on the portal and with the lender.",
+            "te": "SOP అన్ని పత్రాలు పోర్టల్‌పై అప్‌లోడ్ చేయాలని చెబుతుంది. హక్కు పత్రాలు, కొటేషన్లు మరియు లైసెన్సుల ఒకే జాబితా అచ్చు వేయలేదు. పోర్టల్ మరియు రుణదాత వద్ద జాబితాను ధృవీకరించండి."
+          }
+        }
+      ],
+      "projectTypes": [
+        {
+          "id": "dairy",
+          "name": {
+            "en": "Dairy processing",
+            "te": "పాడి ప్రాసెసింగ్"
+          },
+          "blurb": {
+            "en": "Dairy processing and product diversification.",
+            "te": "పాడి ప్రాసెసింగ్ మరియు ఉత్పత్తుల వైవిధ్యం."
+          },
+          "calculator": {
+            "type": "ahidf-interest",
+            "constants": {
+              "subventionRate": 0.03,
+              "subventionYears": 8,
+              "maxLoanShare": 0.9,
+              "maxYears": 10,
+              "maxMoratoriumYears": 2
+            }
+          },
+          "eligibility": [
+            {
+              "id": "ahidf-dairy-ok",
+              "text": {
+                "en": "Dairy processing and product diversification infrastructure is an approved AHIDF activity.",
+                "te": "పాడి ప్రాసెసింగ్ మరియు ఉత్పత్తుల వైవిధ్య మౌలిక సదుపాయం ఆమోదిత AHIDF కార్యకలాపం."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": []
+        },
+        {
+          "id": "meat",
+          "name": {
+            "en": "Meat processing",
+            "te": "మాంసం ప్రాసెసింగ్"
+          },
+          "blurb": {
+            "en": "Meat processing and product diversification.",
+            "te": "మాంసం ప్రాసెసింగ్ మరియు ఉత్పత్తుల వైవిధ్యం."
+          },
+          "calculator": {
+            "type": "ahidf-interest",
+            "constants": {
+              "subventionRate": 0.03,
+              "subventionYears": 8,
+              "maxLoanShare": 0.9,
+              "maxYears": 10,
+              "maxMoratoriumYears": 2
+            }
+          },
+          "eligibility": [
+            {
+              "id": "ahidf-meat-ok",
+              "text": {
+                "en": "Meat processing and product diversification infrastructure is an approved AHIDF activity.",
+                "te": "మాంసం ప్రాసెసింగ్ మరియు ఉత్పత్తుల వైవిధ్య మౌలిక సదుపాయం ఆమోదిత AHIDF కార్యకలాపం."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": []
+        },
+        {
+          "id": "feed",
+          "name": {
+            "en": "Animal feed plant",
+            "te": "పశు దాణా ప్లాంట్"
+          },
+          "blurb": {
+            "en": "Animal feed plant as a named eligible category.",
+            "te": "పేరుపెట్టిన అర్హ వర్గంగా పశు దాణా ప్లాంట్."
+          },
+          "calculator": {
+            "type": "ahidf-interest",
+            "constants": {
+              "subventionRate": 0.03,
+              "subventionYears": 8,
+              "maxLoanShare": 0.9,
+              "maxYears": 10,
+              "maxMoratoriumYears": 2
+            }
+          },
+          "eligibility": [
+            {
+              "id": "ahidf-feed-ok",
+              "text": {
+                "en": "An animal feed plant is an approved AHIDF category.",
+                "te": "పశు దాణా ప్లాంట్ ఆమోదిత AHIDF వర్గం."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": []
+        },
+        {
+          "id": "other",
+          "name": {
+            "en": "Breed, waste and veterinary products",
+            "te": "జాతి, వ్యర్థం మరియు పశు ఔషధాలు"
+          },
+          "blurb": {
+            "en": "Breed improvement and multiplication, animal waste to wealth, and veterinary vaccine and drug production.",
+            "te": "జాతి మెరుగుదల మరియు వృద్ధి, పశు వ్యర్థం నుండి విలువ, పశు వ్యాక్సిన్ మరియు ఔషధ ఉత్పత్తి."
+          },
+          "calculator": {
+            "type": "ahidf-interest",
+            "constants": {
+              "subventionRate": 0.03,
+              "subventionYears": 8,
+              "maxLoanShare": 0.9,
+              "maxYears": 10,
+              "maxMoratoriumYears": 2
+            }
+          },
+          "eligibility": [
+            {
+              "id": "ahidf-other-ok",
+              "text": {
+                "en": "The Cabinet approval named breed improvement technology and breed multiplication farms, animal waste to wealth (agri-waste management), and veterinary vaccine and drug production facilities.",
+                "te": "కేబినెట్ ఆమోదం జాతి మెరుగుదల సాంకేతికత మరియు జాతి వృద్ధి ఫారాలు, పశు వ్యర్థం నుండి విలువ (వ్యవసాయ వ్యర్థ నిర్వహణ) మరియు పశు వ్యాక్సిన్ మరియు ఔషధ ఉత్పత్తి సదుపాయాలను పేర్కొంది."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": []
+        }
+      ]
+    },
+    {
+      "id": "midh",
+      "abbr": "MIDH",
+      "name": {
+        "en": "Mission for Integrated Development of Horticulture",
+        "te": "ఉద్యానవన సమగ్ర అభివృద్ధి మిషన్"
+      },
+      "ministry": {
+        "en": "Horticulture Division, Department of Agriculture & Farmers Welfare",
+        "te": "ఉద్యానవన విభాగం, వ్యవసాయ మరియు రైతు సంక్షేమ శాఖ"
+      },
+      "portal": "https://www.midh.gov.in/",
+      "guideline": {
+        "title": "MIDH Operational Guidelines, April 2025",
+        "url": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf"
+      },
+      "headline": {
+        "en": "Credit-linked back-ended assistance, usually 35% in general areas and 50% in special areas, inside published cost norms.",
+        "te": "రుణంతో ముడిపడిన బ్యాక్-ఎండెడ్ సహాయం, సాధారణంగా సాధారణ ప్రాంతాల్లో 35% మరియు ప్రత్యేక ప్రాంతాల్లో 50%, ప్రచురిత ఖర్చు ప్రమాణాల లోపల."
+      },
+      "summary": {
+        "en": "Horticulture infrastructure under NHM and HMNEH, including pack houses, cold rooms and cold stores up to 5,000 MT for subsidy. Some notes call this support AIDH. The April 2025 guidelines use the name MIDH. A separate notification titled AIDH was not found.",
+        "te": "NHM మరియు HMNEH కింద ఉద్యానవన మౌలిక సదుపాయాలు. ప్యాక్ హౌస్, కోల్డ్ రూమ్ మరియు సబ్సిడీకి 5,000 MT వరకు కోల్డ్ స్టోర్. కొన్ని నోట్స్ దీన్ని AIDH అంటాయి. ఏప్రిల్ 2025 మార్గదర్శకాలు MIDH అనే పేరు వాడతాయి. AIDH పేరుతో వేరే నోటిఫికేషన్ దొరకలేదు."
+      },
+      "window": {
+        "en": "Cost norms below are from the April 2025 operational guidelines. State missions sanction against their annual plan. Confirm the component is open in the State before preparing the DPR.",
+        "te": "కింది ఖర్చు ప్రమాణాలు ఏప్రిల్ 2025 కార్యాచరణ మార్గదర్శకాల నుండి. రాష్ట్ర మిషన్లు వార్షిక ప్రణాళికపై మంజూరు చేస్తాయి. DPRకు ముందు రాష్ట్రంలో భాగం తెరిచి ఉందో ధృవీకరించండి."
+      },
+      "norms": [
+        {
+          "id": "midh-share",
+          "parameter": {
+            "en": "Centre and State share of the Mission",
+            "te": "మిషన్‌లో కేంద్ర మరియు రాష్ట్ర వాటా"
+          },
+          "value": "60:40, and 90:10 in the North East and Himalayan States",
+          "unit": {
+            "en": "Government of India : State",
+            "te": "భారత ప్రభుత్వం : రాష్ట్రం"
+          },
+          "applicability": {
+            "en": "NHB, Coconut Development Board, CIH, national level agencies and Union Territories without a legislature are 100% Government of India. This is the Mission's funding share, not the entrepreneur's subsidy percent.",
+            "te": "NHB, కొబ్బరి అభివృద్ధి బోర్డు, CIH, జాతీయ సంస్థలు మరియు శాసనసభ లేని కేంద్రపాలిత ప్రాంతాలు 100% భారత ప్రభుత్వం. ఇది మిషన్ నిధుల వాటా, వ్యవసాయదారుని సబ్సిడీ శాతం కాదు."
+          },
+          "status": "verified",
+          "sourceTitle": "MIDH Operational Guidelines, April 2025, paragraph 1.1",
+          "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "midh-volume",
+          "parameter": {
+            "en": "Cold-store volume equivalent",
+            "te": "కోల్డ్ స్టోర్ ఘనపరిమాణ సమానం"
+          },
+          "value": "3.4",
+          "unit": {
+            "en": "cubic metres of chamber volume per MT (120 cubic feet)",
+            "te": "ఘనపు మీటర్ల చాంబర్ ఘనపరిమాణం ఒక MTకు (120 ఘనపు అడుగులు)"
+          },
+          "applicability": {
+            "en": "For both positive-temperature (above 0°C) and negative-temperature (below 0°C) cold stores. Ripening chambers use 11 cubic metres per MT. The same paragraph also mentions 4.5 cubic metres; the text extract did not show which facility that factor belongs to, so 4.5 is not used in the calculator.",
+            "te": "ధనాత్మక ఉష్ణోగ్రత (0°C పైన) మరియు రుణాత్మక ఉష్ణోగ్రత (0°C కింద) కోల్డ్ స్టోర్లకు. రైపెనింగ్ చాంబర్లకు MTకు 11 ఘనపు మీటర్లు. అదే పేరా 4.5 ఘనపు మీటర్లను కూడా చెబుతుంది. ఆ కారకం ఏ సదుపాయానికో పాఠ్య సారం చూపలేదు, కాబట్టి కాలిక్యులేటర్ 4.5ను వాడదు."
+          },
+          "status": "verified",
+          "sourceTitle": "MIDH Operational Guidelines, April 2025, post-harvest paragraph",
+          "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "midh-capacity-split",
+          "parameter": {
+            "en": "Which body takes which cold-store capacity",
+            "te": "ఏ సామర్థ్యాన్ని ఏ సంస్థ తీసుకుంటుంది"
+          },
+          "value": "Up to 5,000 MT under NHM/HMNEH; above 5,000 MT up to 20,000 MT under NHB",
+          "unit": {
+            "en": "storage capacity",
+            "te": "నిల్వ సామర్థ్యం"
+          },
+          "applicability": {
+            "en": "A cold store larger than 5,000 MT can still be considered under NHM/HMNEH, but the subsidy is restricted to 5,000 MT. New cold stores are multiple-chamber units with energy-efficient technology approved by the Government.",
+            "te": "5,000 MT కంటే పెద్ద కోల్డ్ స్టోర్‌ను NHM/HMNEH కింద పరిగణించవచ్చు, కానీ సబ్సిడీ 5,000 MTకే పరిమితం. కొత్త కోల్డ్ స్టోర్లు ప్రభుత్వం ఆమోదించిన శక్తి సామర్థ్య సాంకేతికతతో బహుళ గదులు."
+          },
+          "status": "verified",
+          "sourceTitle": "MIDH Operational Guidelines, April 2025",
+          "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "midh-aidh-name",
+          "parameter": {
+            "en": "Whether a separate scheme named AIDH is notified",
+            "te": "AIDH పేరుతో వేరే పథకం నోటిఫై అయిందా"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "This desk uses the April 2025 MIDH operational guidelines for horticulture infrastructure. A guideline titled AIDH was not found. If a State or a later order uses that name, match it to the MIDH component before using these norms.",
+            "te": "ఈ డెస్క్ ఉద్యానవన మౌలిక సదుపాయాలకు ఏప్రిల్ 2025 MIDH కార్యాచరణ మార్గదర్శకాలను వాడుతుంది. AIDH పేరుతో మార్గదర్శకం దొరకలేదు. రాష్ట్రం లేదా తర్వాతి ఆదేశం ఆ పేరు వాడితే, ఈ ప్రమాణాలు వాడే ముందు దాన్ని MIDH భాగంతో సరిపోల్చండి."
+          },
+          "status": "unverified",
+          "sourceTitle": "MIDH Operational Guidelines, April 2025",
+          "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+          "lastVerified": "2026-12-02"
+        }
+      ],
+      "eligibility": [
+        {
+          "id": "midh-credit",
+          "text": {
+            "en": "Post-harvest projects are entrepreneur-driven and receive credit-linked back-ended subsidy. PSUs, government agencies, cooperatives and farmer groups, FPOs or SHGs recognised by the district mission with at least 25 members may take back-ended subsidy without a credit link if they can meet their share.",
+            "te": "పోస్ట్ హార్వెస్ట్ ప్రాజెక్టులు వ్యవసాయదారుల నడిపేవి మరియు రుణంతో ముడిపడిన బ్యాక్-ఎండెడ్ సబ్సిడీ పొందుతాయి. జిల్లా మిషన్ గుర్తించిన, కనీసం 25 మంది సభ్యులున్న PSU, ప్రభుత్వ సంస్థ, సహకార సంఘం, రైతు గుంపు, FPO లేదా SHG తమ వాటా పెట్టగలిగితే రుణ లింకు లేకుండా బ్యాక్-ఎండెడ్ సబ్సిడీ తీసుకోవచ్చు."
+          }
+        },
+        {
+          "id": "midh-nccd",
+          "text": {
+            "en": "The cost-norm tables say the component has to be implemented in accordance with NCCD guidelines. The normative cost is a ceiling. Actual cost follows the options chosen.",
+            "te": "ఖర్చు ప్రమాణ పట్టికలు భాగం NCCD మార్గదర్శకాల ప్రకారం అమలు కావాలని చెబుతాయి. ప్రమాణ ఖర్చు పరిమితి. అసలు ఖర్చు ఎంచుకున్న ఎంపికలపై ఆధారపడి ఉంటుంది."
+          }
+        },
+        {
+          "id": "midh-special",
+          "text": {
+            "en": "Where the table says so, the higher assistance percent applies in the North East and Himalayan States, TSP and scheduled areas, vibrant villages, Andaman & Nicobar and Lakshadweep.",
+            "te": "పట్టిక చెప్పినచోట ఎక్కువ సహాయ శాతం ఈశాన్య మరియు హిమాలయ రాష్ట్రాలు, TSP మరియు షెడ్యూల్డ్ ప్రాంతాలు, వైబ్రంట్ విలేజెస్, అండమాన్ మరియు నికోబార్ మరియు లక్షద్వీప్‌కు వర్తిస్తుంది."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "midh-doc",
+          "status": "confirm",
+          "text": {
+            "en": "The April 2025 cost-norm tables do not print one national document checklist. State horticulture missions ask for the DPR, land records, bank sanction and technical specifications aligned to NCCD. Confirm the live checklist with the State mission.",
+            "te": "ఏప్రిల్ 2025 ఖర్చు ప్రమాణ పట్టికలు ఒకే జాతీయ పత్రాల జాబితా అచ్చు వేయలేదు. రాష్ట్ర ఉద్యానవన మిషన్లు DPR, భూమి రికార్డులు, బ్యాంకు మంజూరు మరియు NCCDకు సరిపోయే సాంకేతిక వివరణలు అడుగుతాయి. రాష్ట్ర మిషన్ వద్ద జాబితాను ధృవీకరించండి."
+          }
+        }
+      ],
+      "projectTypes": [
+        {
+          "id": "farm-gate",
+          "name": {
+            "en": "Farm-gate pack house",
+            "te": "ఫారం-గేట్ ప్యాక్ హౌస్"
+          },
+          "blurb": {
+            "en": "9 m × 6 m, with handling trolley, sorting table and a farm-gate standalone cold store.",
+            "te": "9 మీ × 6 మీ, హ్యాండ్లింగ్ ట్రాలీ, సార్టింగ్ టేబుల్ మరియు ఫారం-గేట్ స్టాండ్‌అలోన్ కోల్డ్ స్టోర్."
+          },
+          "calculator": {
+            "type": "midh-cost",
+            "constants": {
+              "normPerUnitInr": 2500000,
+              "maxUnits": 1,
+              "assistanceGeneral": 0.5,
+              "assistanceSpecial": 0.5,
+              "unitLabel": {
+                "en": "unit",
+                "te": "యూనిట్"
+              }
+            }
+          },
+          "eligibility": [
+            {
+              "id": "midh-fg-50",
+              "text": {
+                "en": "Assistance is 50% only, in every area. It is not the 35/50 split used for most other post-harvest components. The supplier carries a 5-year defect liability with AMC, and 20% of the payment is at the end of 5 years as part of the back-ended subsidy.",
+                "te": "సహాయం అన్ని ప్రాంతాల్లో 50% మాత్రమే. ఇతర పోస్ట్ హార్వెస్ట్ భాగాల 35/50 విభజన కాదు. సరఫరాదారుకు AMCతో 5 సంవత్సరాల లోప బాధ్యత, చెల్లింపులో 20% 5 సంవత్సరాల చివర బ్యాక్-ఎండెడ్ సబ్సిడీలో భాగం."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "midh-fg-cost",
+              "parameter": {
+                "en": "Cost norm, farm-gate pack house",
+                "te": "ఖర్చు ప్రమాణం, ఫారం-గేట్ ప్యాక్ హౌస్"
+              },
+              "value": "25 lakh",
+              "unit": {
+                "en": "₹ per unit, size 9 m × 6 m",
+                "te": "₹ యూనిట్‌కు, పరిమాణం 9 మీ × 6 మీ"
+              },
+              "applicability": {
+                "en": "Actual cost is derived from the options chosen under NCCD guidelines.",
+                "te": "అసలు ఖర్చు NCCD మార్గదర్శకాల కింద ఎంచుకున్న ఎంపికల నుండి వస్తుంది."
+              },
+              "status": "verified",
+              "sourceTitle": "MIDH Operational Guidelines, April 2025, item C.1",
+              "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "integrated-pack",
+          "name": {
+            "en": "Integrated pack house",
+            "te": "ఇంటిగ్రేటెడ్ ప్యాక్ హౌస్"
+          },
+          "blurb": {
+            "en": "18 m × 22 m with sorting, grading, dock leveller and related facilities.",
+            "te": "సార్టింగ్, గ్రేడింగ్, డాక్ లెవెలర్ మరియు సంబంధిత సదుపాయాలతో 18 మీ × 22 మీ."
+          },
+          "calculator": {
+            "type": "midh-cost",
+            "constants": {
+              "normPerUnitInr": 16000000,
+              "maxUnits": 1,
+              "assistanceGeneral": 0.35,
+              "assistanceSpecial": 0.5,
+              "unitLabel": {
+                "en": "unit",
+                "te": "యూనిట్"
+              }
+            }
+          },
+          "eligibility": [
+            {
+              "id": "midh-ip-size",
+              "text": {
+                "en": "Facilities of size 18 m × 22 m with conveyor sorting and grading, washing, drying, weighing, HPT, stacking, a dock-leveller system, and, where needed, pre-cooling, a transit cold room and a reefer van. Pre-cooling and the reefer van are need-based add-ons in integrated mode.",
+                "te": "18 మీ × 22 మీ సదుపాయం, కన్వేయర్ సార్టింగ్ మరియు గ్రేడింగ్, కడగడం, ఆరబెట్టడం, తూకం, HPT, స్టాకింగ్, డాక్ లెవెలర్, అవసరమైతే ప్రీ-కూలింగ్, ట్రాన్సిట్ కోల్డ్ రూమ్ మరియు రీఫర్ వ్యాన్. ప్రీ-కూలింగ్ మరియు రీఫర్ వ్యాన్ ఇంటిగ్రేటెడ్ మోడ్‌లో అవసరం మేరకు యాడ్-ఆన్లు."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "midh-ip-cost",
+              "parameter": {
+                "en": "Cost norm, integrated pack house",
+                "te": "ఖర్చు ప్రమాణం, ఇంటిగ్రేటెడ్ ప్యాక్ హౌస్"
+              },
+              "value": "160 lakh",
+              "unit": {
+                "en": "₹ maximum per beneficiary",
+                "te": "₹ లబ్ధిదారునికి గరిష్ఠం"
+              },
+              "applicability": {
+                "en": "Credit-linked back-ended assistance at 35% in general areas and 50% in the special areas named in the table.",
+                "te": "సాధారణ ప్రాంతాల్లో 35% మరియు పట్టికలో పేర్కొన్న ప్రత్యేక ప్రాంతాల్లో 50% రుణంతో ముడిపడిన బ్యాక్-ఎండెడ్ సహాయం."
+              },
+              "status": "verified",
+              "sourceTitle": "MIDH Operational Guidelines, April 2025, item C.2",
+              "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "midh-ip-plan",
+              "parameter": {
+                "en": "Indicative building size",
+                "te": "సూచన భవన పరిమాణం"
+              },
+              "value": "18 × 22",
+              "unit": {
+                "en": "m plan, exclusive of the dock; corner height 5 m, centre height 7 m",
+                "te": "మీ ప్లాన్, డాక్ కాకుండా; మూల ఎత్తు 5 మీ, మధ్య ఎత్తు 7 మీ"
+              },
+              "applicability": {
+                "en": "Covered dock on at least two sides.",
+                "te": "కనీసం రెండు వైపులా కప్పబడిన డాక్."
+              },
+              "status": "verified",
+              "sourceTitle": "NHB Engineering Guidelines 2025, integrated pack house minimum standards",
+              "sourceUrl": "https://nhb.gov.in/guideline/ENGINEERINGGUIDELINES2025.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "midh-ip-dock",
+              "parameter": {
+                "en": "Truck-dock finish floor",
+                "te": "ట్రక్ డాక్ ఫినిష్ ఫ్లోర్"
+              },
+              "value": "1.06",
+              "unit": {
+                "en": "m above road level",
+                "te": "రోడ్డు స్థాయికి పైన మీటర్లు"
+              },
+              "applicability": {
+                "en": "NHB states the docking dispatch area should be approximately 1.06 m from road level. Minimum dock on two sides is 2 m wide × 1.06 m high. If dock levellers are on one side only, the other dock may be reduced to 1 m wide with a ramp and stair.",
+                "te": "NHB డాకింగ్ డిస్పాచ్ ప్రాంతం రోడ్డు స్థాయి నుండి సుమారు 1.06 మీ ఉండాలని చెబుతుంది. రెండు వైపులా కనిష్ఠ డాక్ 2 మీ వెడల్పు × 1.06 మీ ఎత్తు. డాక్ లెవెలర్లు ఒక వైపు మాత్రమే ఉంటే మరో డాక్ ర్యాంప్ మరియు మెట్లతో 1 మీ వెడల్పుకు తగ్గవచ్చు."
+              },
+              "status": "verified",
+              "sourceTitle": "NHB Engineering Guidelines 2025, integrated pack house",
+              "sourceUrl": "https://nhb.gov.in/guideline/ENGINEERINGGUIDELINES2025.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "cold-storage",
+          "name": {
+            "en": "Cold storage",
+            "te": "కోల్డ్ స్టోరేజ్"
+          },
+          "blurb": {
+            "en": "Type I, onion, Type II, CA and dry spices. Subsidy capacity capped at 5,000 MT under NHM/HMNEH.",
+            "te": "టైప్ I, ఉల్లి, టైప్ II, CA మరియు ఎండు సుగంధ ద్రవ్యాలు. NHM/HMNEH కింద సబ్సిడీ సామర్థ్యం 5,000 MTకు పరిమితం."
+          },
+          "calculator": {
+            "type": "midh-cost",
+            "constants": {
+              "normPerUnitInr": 9600,
+              "maxUnits": 5000,
+              "assistanceGeneral": 0.35,
+              "assistanceSpecial": 0.5,
+              "unitLabel": {
+                "en": "MT",
+                "te": "MT"
+              },
+              "choices": [
+                {
+                  "id": "cs1-civil",
+                  "normPerUnitInr": 9600,
+                  "label": {
+                    "en": "Type I, civil — ₹9,600/MT",
+                    "te": "టైప్ I, సివిల్ — ₹9,600/MT"
+                  }
+                },
+                {
+                  "id": "cs1-peb",
+                  "normPerUnitInr": 12000,
+                  "label": {
+                    "en": "Type I, civil and PEB — ₹12,000/MT",
+                    "te": "టైప్ I, సివిల్ మరియు PEB — ₹12,000/MT"
+                  }
+                },
+                {
+                  "id": "onion-civil",
+                  "normPerUnitInr": 9600,
+                  "label": {
+                    "en": "Type I onion, civil — ₹9,600/MT",
+                    "te": "టైప్ I ఉల్లి, సివిల్ — ₹9,600/MT"
+                  }
+                },
+                {
+                  "id": "onion-peb",
+                  "normPerUnitInr": 12000,
+                  "label": {
+                    "en": "Type I onion, civil and PEB — ₹12,000/MT",
+                    "te": "టైప్ I ఉల్లి, సివిల్ మరియు PEB — ₹12,000/MT"
+                  }
+                },
+                {
+                  "id": "cs2",
+                  "normPerUnitInr": 12000,
+                  "label": {
+                    "en": "Type II, civil and PEB — ₹12,000/MT",
+                    "te": "టైప్ II, సివిల్ మరియు PEB — ₹12,000/MT"
+                  }
+                },
+                {
+                  "id": "cs2ca",
+                  "normPerUnitInr": 12000,
+                  "label": {
+                    "en": "Type II with CA — ₹12,000/MT",
+                    "te": "CAతో టైప్ II — ₹12,000/MT"
+                  }
+                },
+                {
+                  "id": "cs4-civil",
+                  "normPerUnitInr": 9600,
+                  "label": {
+                    "en": "Dry spices and raisins, civil — ₹9,600/MT",
+                    "te": "ఎండు సుగంధ ద్రవ్యాలు మరియు ఎండుద్రాక్ష, సివిల్ — ₹9,600/MT"
+                  }
+                },
+                {
+                  "id": "cs4-peb",
+                  "normPerUnitInr": 12000,
+                  "label": {
+                    "en": "Dry spices and raisins, civil and PEB — ₹12,000/MT",
+                    "te": "ఎండు సుగంధ ద్రవ్యాలు మరియు ఎండుద్రాక్ష, సివిల్ మరియు PEB — ₹12,000/MT"
+                  }
+                }
+              ],
+              "volume": {
+                "cumPerMt": 3.4
+              }
+            }
+          },
+          "eligibility": [
+            {
+              "id": "midh-cs-multi",
+              "text": {
+                "en": "Assistance for a new cold store is for multiple-chamber units with energy-efficient technology and standards approved by the Government. Technical scrutiny follows NCCD guidelines.",
+                "te": "కొత్త కోల్డ్ స్టోర్ సహాయం ప్రభుత్వం ఆమోదించిన శక్తి సామర్థ్య సాంకేతికత మరియు ప్రమాణాలతో బహుళ గదుల యూనిట్లకు. సాంకేతిక పరిశీలన NCCD మార్గదర్శకాలను అనుసరిస్తుంది."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "midh-cs1",
+              "parameter": {
+                "en": "Cold storage Type I, civil construction",
+                "te": "కోల్డ్ స్టోరేజ్ టైప్ I, సివిల్ నిర్మాణం"
+              },
+              "value": "9600",
+              "unit": {
+                "en": "₹ per MT, maximum 5,000 MT",
+                "te": "₹ MTకు, గరిష్ఠం 5,000 MT"
+              },
+              "applicability": {
+                "en": "Civil construction including PUF/PIR panels, ante-rooms, refrigeration, electricals, administrative block, safety and a basic mezzanine. Add-on equipment is a separate ceiling of ₹50 lakh per project.",
+                "te": "PUF/PIR ప్యానెల్స్, యాంటీ రూమ్‌లు, రిఫ్రిజరేషన్, ఎలక్ట్రికల్స్, అడ్మినిస్ట్రేటివ్ బ్లాక్, భద్రత మరియు ప్రాథమిక మెజ్జనైన్‌తో సివిల్ నిర్మాణం. యాడ్-ఆన్ పరికరాలకు ప్రాజెక్టుకు ₹50 లక్షల వేరే పరిమితి."
+              },
+              "status": "verified",
+              "sourceTitle": "MIDH Operational Guidelines, April 2025, item C.7",
+              "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "midh-cs1-peb",
+              "parameter": {
+                "en": "Cold storage Type I, civil and PEB",
+                "te": "కోల్డ్ స్టోరేజ్ టైప్ I, సివిల్ మరియు PEB"
+              },
+              "value": "12000",
+              "unit": {
+                "en": "₹ per MT, maximum 5,000 MT",
+                "te": "₹ MTకు, గరిష్ఠం 5,000 MT"
+              },
+              "applicability": {
+                "en": "Same assistance pattern: 35% general areas, 50% special areas.",
+                "te": "అదే సహాయ విధానం: సాధారణ ప్రాంతాలు 35%, ప్రత్యేక ప్రాంతాలు 50%."
+              },
+              "status": "verified",
+              "sourceTitle": "MIDH Operational Guidelines, April 2025, item C.7 (ii)",
+              "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "midh-cs2",
+              "parameter": {
+                "en": "Cold storage Type II and Type II with CA",
+                "te": "కోల్డ్ స్టోరేజ్ టైప్ II మరియు CAతో టైప్ II"
+              },
+              "value": "12000",
+              "unit": {
+                "en": "₹ per MT, maximum 5,000 MT",
+                "te": "₹ MTకు, గరిష్ఠం 5,000 MT"
+              },
+              "applicability": {
+                "en": "Type II add-on equipment has a separate ceiling of ₹195 lakh per project. CA other components have a ceiling of ₹940 lakh per project, and the guideline says maximum subsidy for a CA store may not exceed ₹900 lakh including add-ons.",
+                "te": "టైప్ II యాడ్-ఆన్ పరికరాలకు ప్రాజెక్టుకు ₹195 లక్షల వేరే పరిమితి. CA ఇతర భాగాలకు ప్రాజెక్టుకు ₹940 లక్షల పరిమితి. CA స్టోర్‌కు యాడ్-ఆన్లతో కలిపి గరిష్ఠ సబ్సిడీ ₹900 లక్షలు మించకూడదని మార్గదర్శకం చెబుతుంది."
+              },
+              "status": "verified",
+              "sourceTitle": "MIDH Operational Guidelines, April 2025, items C.9 and C.10",
+              "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "midh-precool",
+              "parameter": {
+                "en": "Pre-cooling unit",
+                "te": "ప్రీ-కూలింగ్ యూనిట్"
+              },
+              "value": "5 lakh",
+              "unit": {
+                "en": "₹ per MT, maximum",
+                "te": "₹ MTకు, గరిష్ఠం"
+              },
+              "applicability": {
+                "en": "Back-ended assistance at 35% in general areas and 50% in special areas. A mobile pre-cooling unit is a separate norm of ₹30 lakh.",
+                "te": "సాధారణ ప్రాంతాల్లో 35% మరియు ప్రత్యేక ప్రాంతాల్లో 50% బ్యాక్-ఎండెడ్ సహాయం. మొబైల్ ప్రీ-కూలింగ్ యూనిట్ వేరే ప్రమాణం ₹30 లక్షలు."
+              },
+              "status": "verified",
+              "sourceTitle": "MIDH Operational Guidelines, April 2025, items C.4 and C.5",
+              "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "ripening",
+          "name": {
+            "en": "Ripening chamber",
+            "te": "రైపెనింగ్ చాంబర్"
+          },
+          "blurb": {
+            "en": "Called CS-3 in the April 2025 norms. Non-pressurised and pressurised rates differ.",
+            "te": "ఏప్రిల్ 2025 ప్రమాణాల్లో CS-3. నాన్-ప్రెషరైజ్డ్ మరియు ప్రెషరైజ్డ్ రేట్లు వేరు."
+          },
+          "calculator": {
+            "type": "midh-cost",
+            "constants": {
+              "normPerUnitInr": 100000,
+              "maxUnits": null,
+              "assistanceGeneral": 0.35,
+              "assistanceSpecial": 0.5,
+              "unitLabel": {
+                "en": "MT",
+                "te": "MT"
+              },
+              "choices": [
+                {
+                  "id": "nonpress",
+                  "normPerUnitInr": 100000,
+                  "label": {
+                    "en": "Non-pressurised — ₹1.00 lakh/MT",
+                    "te": "నాన్-ప్రెషరైజ్డ్ — ₹1.00 లక్ష/MT"
+                  }
+                },
+                {
+                  "id": "press",
+                  "normPerUnitInr": 120000,
+                  "label": {
+                    "en": "Pressurised — ₹1.20 lakh/MT",
+                    "te": "ప్రెషరైజ్డ్ — ₹1.20 లక్ష/MT"
+                  }
+                }
+              ],
+              "volume": {
+                "cumPerMt": 11
+              }
+            }
+          },
+          "eligibility": [
+            {
+              "id": "midh-rip-eq",
+              "text": {
+                "en": "For capacity, 11 cubic metres of chamber space is equivalent to 1 MT in a ripening chamber.",
+                "te": "సామర్థ్యానికి, రైపెనింగ్ చాంబర్‌లో 11 ఘనపు మీటర్ల చాంబర్ స్థలం 1 MTకు సమానం."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "midh-rip-np",
+              "parameter": {
+                "en": "Non-pressurised ripening chamber",
+                "te": "నాన్-ప్రెషరైజ్డ్ రైపెనింగ్ చాంబర్"
+              },
+              "value": "1.00 lakh",
+              "unit": {
+                "en": "₹ per MT",
+                "te": "₹ MTకు"
+              },
+              "applicability": {
+                "en": "Credit-linked back-ended assistance at 35% or 50%.",
+                "te": "35% లేదా 50% రుణంతో ముడిపడిన బ్యాక్-ఎండెడ్ సహాయం."
+              },
+              "status": "verified",
+              "sourceTitle": "MIDH Operational Guidelines, April 2025, item C.15",
+              "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "midh-rip-p",
+              "parameter": {
+                "en": "Pressurised ripening chamber",
+                "te": "ప్రెషరైజ్డ్ రైపెనింగ్ చాంబర్"
+              },
+              "value": "1.20 lakh",
+              "unit": {
+                "en": "₹ per MT",
+                "te": "₹ MTకు"
+              },
+              "applicability": {
+                "en": "Credit-linked back-ended assistance at 35% or 50%.",
+                "te": "35% లేదా 50% రుణంతో ముడిపడిన బ్యాక్-ఎండెడ్ సహాయం."
+              },
+              "status": "verified",
+              "sourceTitle": "MIDH Operational Guidelines, April 2025, item C.15 (ii)",
+              "sourceUrl": "https://nhb.gov.in/writereaddata/MIDH_Guidelines.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kusum",
+      "abbr": "PM-KUSUM",
+      "name": {
+        "en": "PM-KUSUM",
+        "te": "పీఎం-కుసుమ్"
+      },
+      "ministry": {
+        "en": "Ministry of New and Renewable Energy",
+        "te": "నూతన మరియు పునరుత్పాదక ఇంధన మంత్రిత్వ శాఖ"
+      },
+      "portal": "https://pmkusum.mnre.gov.in/",
+      "guideline": {
+        "title": "Comprehensive guidelines, 17 January 2024",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/20240118413909461.pdf"
+      },
+      "headline": {
+        "en": "Central assistance is 30%, or 50% in the North East, hilly areas and islands, for pumps and solarisation. Component A has no farmer CFA.",
+        "te": "పంపులు మరియు సోలారైజేషన్‌కు కేంద్ర సహాయం 30%, ఈశాన్యం, కొండ ప్రాంతాలు మరియు దీవుల్లో 50%. కాంపోనెంట్ Aకు రైతు CFA లేదు."
+      },
+      "summary": {
+        "en": "Decentralised solar plants on farmers' land, standalone solar agriculture pumps, and solarisation of grid-connected agriculture pumps including feeder-level solarisation. Rupee-per-HP benchmark prices are issued separately and are not stored here.",
+        "te": "రైతుల భూమిపై వికేంద్రీకృత సోలార్ ప్లాంట్లు, స్టాండ్‌అలోన్ సోలార్ వ్యవసాయ పంపులు మరియు ఫీడర్ స్థాయితో సహా గ్రిడ్ వ్యవసాయ పంపుల సోలారైజేషన్. హార్స్‌పవర్‌కు రూపాయి బెంచ్‌మార్క్ ధరలు విడిగా వస్తాయి, ఇక్కడ నిల్వ చేయలేదు."
+      },
+      "window": {
+        "en": "The January 2024 guidelines say the scheme was extended till March 2026 and aim at solar capacity by March 2026. Whether it remained open after that date was not verified.",
+        "te": "జనవరి 2024 మార్గదర్శకాలు పథకం మార్చి 2026 వరకు పొడిగించబడిందని, మార్చి 2026 నాటికి సోలార్ సామర్థ్య లక్ష్యం ఉందని చెబుతాయి. ఆ తేదీ తర్వాత తెరిచి ఉందా అనేది ధృవీకరించలేదు."
+      },
+      "norms": [
+        {
+          "id": "kusum-targets",
+          "parameter": {
+            "en": "Scheme components in the January 2024 guidelines",
+            "te": "జనవరి 2024 మార్గదర్శకాల్లో పథక భాగాలు"
+          },
+          "value": "10,000 MW of plants; 14 lakh standalone pumps; 35 lakh grid pumps including feeder solarisation",
+          "unit": {
+            "en": "Component A; B; C",
+            "te": "కాంపోనెంట్ A; B; C"
+          },
+          "applicability": {
+            "en": "Quantities may move between Component B and Component C. Central financial support stated in the guidelines is ₹34,422 crore, for about 34,800 MW by March 2026.",
+            "te": "పరిమాణాలు కాంపోనెంట్ B మరియు C మధ్య మారవచ్చు. మార్గదర్శకాల్లో కేంద్ర ఆర్థిక సహాయం ₹34,422 కోట్లు, మార్చి 2026 నాటికి సుమారు 34,800 MW."
+          },
+          "status": "verified",
+          "sourceTitle": "PM-KUSUM guidelines, 17 January 2024, section 2",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/20240118413909461.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "kusum-benchmark-hp",
+          "parameter": {
+            "en": "Current benchmark cost per HP of a standalone solar pump",
+            "te": "స్టాండ్‌అలోన్ సోలార్ పంపు హార్స్‌పవర్‌కు ప్రస్తుత బెంచ్‌మార్క్ ఖర్చు"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "MNRE issues benchmark costs for capacities and models from time to time. The January 2024 guidelines do not print a rupee-per-HP table. Enter the latest benchmark in the calculator. Do not reuse an old State tender rate as if it were the national benchmark.",
+            "te": "MNRE సామర్థ్యాలు మరియు మోడళ్ల బెంచ్‌మార్క్ ఖర్చులను ఎప్పటికప్పుడు విడుదల చేస్తుంది. జనవరి 2024 మార్గదర్శకాల్లో హార్స్‌పవర్‌కు రూపాయి పట్టిక లేదు. కాలిక్యులేటర్‌లో తాజా బెంచ్‌మార్క్‌ను నమోదు చేయండి. పాత రాష్ట్ర టెండర్ రేటును జాతీయ బెంచ్‌మార్క్‌గా వాడకండి."
+          },
+          "status": "unverified",
+          "sourceTitle": "PM-KUSUM guidelines, 17 January 2024, paragraph 5.3.1",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/20240118413909461.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "kusum-open",
+          "parameter": {
+            "en": "Whether PM-KUSUM sanctions are open after March 2026",
+            "te": "మార్చి 2026 తర్వాత పీఎం-కుసుమ్ మంజూరులు తెరిచి ఉన్నాయా"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "The January 2024 guidelines extend the scheme till March 2026. A later extension was not verified on 2 December 2026.",
+            "te": "జనవరి 2024 మార్గదర్శకాలు పథకాన్ని మార్చి 2026 వరకు పొడిగిస్తాయి. తర్వాతి పొడిగింపు 2 డిసెంబర్ 2026న ధృవీకరించలేదు."
+          },
+          "status": "unverified",
+          "sourceTitle": "PM-KUSUM guidelines, 17 January 2024, paragraph 1.2",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/20240118413909461.pdf",
+          "lastVerified": "2026-12-02"
+        }
+      ],
+      "eligibility": [
+        {
+          "id": "kusum-dcr",
+          "text": {
+            "en": "Component quality rules require indigenous solar panels and cells where the guideline says so. A separate January 2024 clarification relaxed the domestic-cell condition for Component C feeder-level solarisation until 31 March 2024. Do not assume that relaxation is still in force.",
+            "te": "మార్గదర్శకం చెప్పినచోట స్వదేశీ సోలార్ ప్యానెల్స్ మరియు సెల్స్ అవసరం. వేరే జనవరి 2024 స్పష్టీకరణ కాంపోనెంట్ C ఫీడర్ సోలారైజేషన్‌కు దేశీయ సెల్ షరతును 31 మార్చి 2024 వరకు సడలించింది. ఆ సడలింపు ఇంకా అమలులో ఉందని భావించకండి."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "kusum-doc",
+          "status": "confirm",
+          "text": {
+            "en": "Applications go to the State implementing agency or DISCOM, or to the national portal where the State is not sharing the subsidy. The exact form set is State-specific. Confirm it with the implementing agency.",
+            "te": "దరఖాస్తులు రాష్ట్ర అమలు సంస్థ లేదా డిస్కంకు, లేదా రాష్ట్రం సబ్సిడీ పంచుకోని చోట జాతీయ పోర్టల్‌కు వెళ్తాయి. ఖచ్చితమైన ఫారాలు రాష్ట్రాన్ని బట్టి ఉంటాయి. అమలు సంస్థ వద్ద ధృవీకరించండి."
+          }
+        }
+      ],
+      "projectTypes": [
+        {
+          "id": "comp-a",
+          "name": {
+            "en": "Component A — solar plant",
+            "te": "కాంపోనెంట్ A — సోలార్ ప్లాంట్"
+          },
+          "blurb": {
+            "en": "500 kW to 2 MW on or through farmers' land. No central subsidy to the farmer. DISCOMs get a performance incentive.",
+            "te": "రైతుల భూమిపై లేదా ద్వారా 500 kW నుండి 2 MW. రైతుకు కేంద్ర సబ్సిడీ లేదు. డిస్కంలకు పనితీరు ప్రోత్సాహకం."
+          },
+          "calculator": {
+            "type": "kusum-a",
+            "constants": {
+              "minMw": 0.5,
+              "maxMw": 2,
+              "pbiPerUnitInr": 0.4,
+              "pbiPerMwInr": 660000,
+              "pbiYears": 5
+            }
+          },
+          "eligibility": [
+            {
+              "id": "kusum-a-who",
+              "text": {
+                "en": "The plant is installed by a farmer on the farmer's own land, alone or with a group of farmers, a cooperative, a panchayat, an FPO or a water-users association, or through a developer. The farmer may lease land to the DISCOM or a developer.",
+                "te": "ప్లాంట్ రైతు సొంత భూమిపై, ఒంటరిగా లేదా రైతుల గుంపు, సహకార సంఘం, పంచాయతీ, FPO లేదా నీటి వినియోగదారుల సంఘంతో, లేదా డెవలపర్ ద్వారా ఏర్పాటు అవుతుంది. రైతు భూమిని డిస్కం లేదా డెవలపర్‌కు లీజుకు ఇవ్వవచ్చు."
+              }
+            },
+            {
+              "id": "kusum-a-size",
+              "text": {
+                "en": "Plant capacity is 500 kW to 2 MW, preferably within five kilometres of the substation. The DISCOM buys the power at a pre-fixed levelised tariff. The PPA is 25 years from commercial operation.",
+                "te": "ప్లాంట్ సామర్థ్యం 500 kW నుండి 2 MW, సాధ్యమైతే సబ్‌స్టేషన్‌కు ఐదు కిలోమీటర్లలోపు. డిస్కం ముందే నిర్ణయించిన లెవలైజ్డ్ టారిఫ్‌కు విద్యుత్ కొంటుంది. PPA వాణిజ్య ప్రారంభం నుండి 25 సంవత్సరాలు."
+              }
+            },
+            {
+              "id": "kusum-a-aif",
+              "text": {
+                "en": "Under AIF, Component A is eligible for individual farmers, groups, FPOs, cooperatives and panchayats for plants up to 2 MW on barren, cultivable, uncultivable, pasture or marshy land. That is an AIF interest-subvention route, not a PM-KUSUM capital subsidy.",
+                "te": "AIF కింద కాంపోనెంట్ A వ్యక్తిగత రైతులు, గుంపులు, FPOలు, సహకార సంఘాలు మరియు పంచాయతీలకు బంజరు, సాగు, సాగుకాని, పచ్చిక లేదా బురద భూమిపై 2 MW వరకు ప్లాంట్లకు అర్హం. అది AIF వడ్డీ రాయితీ మార్గం, పీఎం-కుసుమ్ మూలధన సబ్సిడీ కాదు."
+              }
+            }
+          ],
+          "documents": [
+            {
+              "id": "kusum-a-fee",
+              "status": "stated",
+              "text": {
+                "en": "Application to the DISCOM or State agency. Processing fee not higher than ₹5,000 per MW or part thereof. If there is bidding, earnest money of ₹1 lakh per MW as a bank guarantee.",
+                "te": "డిస్కం లేదా రాష్ట్ర సంస్థకు దరఖాస్తు. ప్రాసెసింగ్ రుసుము MWకు లేదా దాని భాగానికి ₹5,000 కంటే ఎక్కువ కాదు. బిడ్డింగ్ ఉంటే MWకు ₹1 లక్ష అర్పెస్ట్ మనీ, బ్యాంకు గ్యారంటీగా."
+              }
+            }
+          ],
+          "norms": [
+            {
+              "id": "kusum-a-pbi",
+              "parameter": {
+                "en": "Performance-based incentive to the DISCOM",
+                "te": "డిస్కంకు పనితీరు ఆధారిత ప్రోత్సాహకం"
+              },
+              "value": "0.40 per unit or ₹6.6 lakh per MW, whichever is less",
+              "unit": {
+                "en": "₹, for five years from commercial operation",
+                "te": "₹, వాణిజ్య ప్రారంభం నుండి ఐదు సంవత్సరాలు"
+              },
+              "applicability": {
+                "en": "Paid to the DISCOM, not to the farmer. The DISCOM must show timely lease rent, where lease applies, and payment for monthly units purchased.",
+                "te": "డిస్కంకు చెల్లిస్తారు, రైతుకు కాదు. లీజు వర్తించే చోట సకాలంలో లీజు అద్దె మరియు కొన్న నెలవారీ యూనిట్ల చెల్లింపు చూపాలి."
+              },
+              "status": "verified",
+              "sourceTitle": "PM-KUSUM guidelines, 17 January 2024, paragraph 4.9",
+              "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/20240118413909461.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "kusum-a-nocfa",
+              "parameter": {
+                "en": "Central financial assistance to the farmer under Component A",
+                "te": "కాంపోనెంట్ A కింద రైతుకు కేంద్ర ఆర్థిక సహాయం"
+              },
+              "value": "None in the January 2024 guidelines",
+              "unit": {
+                "en": "farmer income is tariff or lease rent",
+                "te": "రైతు ఆదాయం టారిఫ్ లేదా లీజు అద్దె"
+              },
+              "applicability": {
+                "en": "Do not apply the 30% or 50% CFA of Components B and C to a Component A plant.",
+                "te": "కాంపోనెంట్ B మరియు C యొక్క 30% లేదా 50% CFAను కాంపోనెంట్ A ప్లాంట్‌కు వర్తింపజేయకండి."
+              },
+              "status": "verified",
+              "sourceTitle": "PM-KUSUM guidelines, 17 January 2024, section 4",
+              "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/20240118413909461.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "comp-b",
+          "name": {
+            "en": "Component B — standalone pump",
+            "te": "కాంపోనెంట్ B — స్టాండ్‌అలోన్ పంపు"
+          },
+          "blurb": {
+            "en": "Replacement of diesel pumps where the grid is not available. CFA is a percent of the lower of benchmark and tender cost.",
+            "te": "గ్రిడ్ లేని చోట డీజిల్ పంపుల స్థానంలో. CFA బెంచ్‌మార్క్ మరియు టెండర్ ఖర్చులో తక్కువ దానిపై శాతం."
+          },
+          "calculator": {
+            "type": "kusum-b",
+            "constants": {
+              "cfaGeneral": 0.3,
+              "cfaSpecial": 0.5,
+              "stateShareMin": 0.3,
+              "hpCapGeneral": 7.5,
+              "hpCapSpecial": 15
+            }
+          },
+          "eligibility": [
+            {
+              "id": "kusum-b-who",
+              "text": {
+                "en": "Individual farmers in off-grid areas. Priority to small and marginal farmers and to farmers using micro-irrigation.",
+                "te": "ఆఫ్-గ్రిడ్ ప్రాంతాల్లోని వ్యక్తిగత రైతులు. చిన్న మరియు సన్నకారు రైతులకు, సూక్ష్మ నీటిపారుదల వాడే రైతులకు ప్రాధాన్యం."
+              }
+            },
+            {
+              "id": "kusum-b-hp",
+              "text": {
+                "en": "Pumps above 7.5 HP are allowed, but CFA is limited to the CFA for a 7.5 HP pump. In the North East, the hilly region named in the guideline (Jammu & Kashmir, Ladakh, Uttarakhand and Himachal Pradesh) and the islands, CFA is available up to 15 HP, and pumps up to 15 HP are restricted to 10% of total installations.",
+                "te": "7.5 HP పైన పంపులు అనుమతి, కానీ CFA 7.5 HP పంపు CFAకే పరిమితం. ఈశాన్యం, మార్గదర్శకంలో పేర్కొన్న కొండ ప్రాంతం (జమ్మూ మరియు కాశ్మీర్, లడాఖ్, ఉత్తరాఖండ్ మరియు హిమాచల్ ప్రదేశ్) మరియు దీవుల్లో CFA 15 HP వరకు, 15 HP వరకు పంపులు మొత్తం స్థాపనల్లో 10%కు పరిమితం."
+              }
+            },
+            {
+              "id": "kusum-b-kw",
+              "text": {
+                "en": "Solar PV capacity in kW may not exceed the pump capacity in HP. The guideline's example: a 3 HP pump cannot have more than 3 kW of solar capacity.",
+                "te": "kWలో సోలార్ PV సామర్థ్యం HPలో పంపు సామర్థ్యాన్ని మించకూడదు. మార్గదర్శక ఉదాహరణ: 3 HP పంపుకు 3 kW కంటే ఎక్కువ సోలార్ సామర్థ్యం ఉండకూడదు."
+              }
+            },
+            {
+              "id": "kusum-b-state",
+              "text": {
+                "en": "With State share, the Centre pays 30% (50% in the special areas) of benchmark or tender cost, whichever is lower. The State pays at least 30%. The farmer's balance is up to 40% in general areas, for which bank finance is available with an upfront payment. If the State does not contribute, the farmer may proceed on central assistance only and bears the rest.",
+                "te": "రాష్ట్ర వాటాతో కేంద్రం బెంచ్‌మార్క్ లేదా టెండర్ ఖర్చులో తక్కువ దానిపై 30% (ప్రత్యేక ప్రాంతాల్లో 50%) చెల్లిస్తుంది. రాష్ట్రం కనీసం 30% చెల్లిస్తుంది. సాధారణ ప్రాంతాల్లో రైతు బ్యాలెన్స్ 40% వరకు, ముందస్తు చెల్లింపుతో బ్యాంకు రుణం అందుబాటులో ఉంటుంది. రాష్ట్రం వాటా ఇవ్వకపోతే రైతు కేంద్ర సహాయంతో మాత్రమే ముందుకు వెళ్లి మిగతా భరిస్తాడు."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "kusum-b-cfa",
+              "parameter": {
+                "en": "Central financial assistance, standalone pump",
+                "te": "కేంద్ర ఆర్థిక సహాయం, స్టాండ్‌అలోన్ పంపు"
+              },
+              "value": "30, or 50 in the North East, hilly region and islands",
+              "unit": {
+                "en": "% of benchmark cost or tender cost, whichever is lower",
+                "te": "% బెంచ్‌మార్క్ ఖర్చు లేదా టెండర్ ఖర్చు, ఏది తక్కువైతే అది"
+              },
+              "applicability": {
+                "en": "State share, where given, is at least 30%. The calculator does not store a rupee price.",
+                "te": "రాష్ట్ర వాటా ఇచ్చే చోట కనీసం 30%. కాలిక్యులేటర్ రూపాయి ధరను నిల్వ చేయదు."
+              },
+              "status": "verified",
+              "sourceTitle": "PM-KUSUM guidelines, 17 January 2024, paragraphs 5.2.2 and 5.3.1",
+              "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/20240118413909461.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "comp-c",
+          "name": {
+            "en": "Component C — pump and feeder solarisation",
+            "te": "కాంపోనెంట్ C — పంపు మరియు ఫీడర్ సోలారైజేషన్"
+          },
+          "blurb": {
+            "en": "Individual pump solarisation and feeder-level solar plants. Two official ways of stating the feeder CFA are shown side by side.",
+            "te": "వ్యక్తిగత పంపు సోలారైజేషన్ మరియు ఫీడర్ స్థాయి సోలార్ ప్లాంట్లు. ఫీడర్ CFAను చెప్పే రెండు అధికారిక పద్ధతులు పక్కపక్కనే చూపబడతాయి."
+          },
+          "calculator": {
+            "type": "kusum-c",
+            "constants": {
+              "cfaGeneral": 0.3,
+              "cfaSpecial": 0.5,
+              "statedPerMwGeneral": 10500000,
+              "statedPerMwSpecial": 17500000,
+              "hpCapGeneral": 7.5,
+              "hpCapSpecial": 15,
+              "pvMultiple": 2
+            }
+          },
+          "eligibility": [
+            {
+              "id": "kusum-c-ips",
+              "text": {
+                "en": "For individual pump solarisation, CFA is limited to solar PV capacity up to two times the pump capacity in kW, for pumps up to 7.5 HP. Higher pumps are allowed, but CFA stops at the 7.5 HP equivalent, or 15 HP in the special areas with the 10% installation cap.",
+                "te": "వ్యక్తిగత పంపు సోలారైజేషన్‌కు CFA, 7.5 HP వరకు పంపులకు, kWలో పంపు సామర్థ్యానికి రెండు రెట్లు వరకు సోలార్ PV సామర్థ్యానికి పరిమితం. పెద్ద పంపులు అనుమతి, కానీ CFA 7.5 HP సమానం వద్ద ఆగుతుంది, ప్రత్యేక ప్రాంతాల్లో 10% స్థాపన పరిమితితో 15 HP."
+              }
+            },
+            {
+              "id": "kusum-c-fls",
+              "text": {
+                "en": "Feeder-level solarisation may be CAPEX or RESCO. There is no cap on plant capacity for the feeder, but CFA follows agriculture consumption. Minimum annual CUF used for the eligible-capacity calculation is 19%. Distribution losses are not added.",
+                "te": "ఫీడర్ స్థాయి సోలారైజేషన్ CAPEX లేదా RESCO కావచ్చు. ఫీడర్‌కు ప్లాంట్ సామర్థ్య పరిమితి లేదు, కానీ CFA వ్యవసాయ వినియోగాన్ని అనుసరిస్తుంది. అర్హ సామర్థ్య లెక్కకు కనిష్ఠ వార్షిక CUF 19%. పంపిణీ నష్టాలు కలపరు."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "kusum-c-percent",
+              "parameter": {
+                "en": "CFA percent, individual pump solarisation and feeder solarisation",
+                "te": "CFA శాతం, వ్యక్తిగత పంపు సోలారైజేషన్ మరియు ఫీడర్ సోలారైజేషన్"
+              },
+              "value": "30, or 50 in the North East, hilly areas and islands",
+              "unit": {
+                "en": "% of benchmark or discovered cost, whichever is lower",
+                "te": "% బెంచ్‌మార్క్ లేదా కనుగొన్న ఖర్చు, ఏది తక్కువైతే అది"
+              },
+              "applicability": {
+                "en": "Individual pump solarisation follows the Component B release conditions. There is no CFA merely for replacing a less efficient grid pump.",
+                "te": "వ్యక్తిగత పంపు సోలారైజేషన్ కాంపోనెంట్ B విడుదల షరతులను అనుసరిస్తుంది. తక్కువ సామర్థ్య గ్రిడ్ పంపును మార్చడానికి మాత్రమే CFA లేదు."
+              },
+              "status": "verified",
+              "sourceTitle": "PM-KUSUM guidelines, 17 January 2024, paragraphs 6.3.5 and 6.4.4",
+              "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/20240118413909461.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "kusum-c-rupee",
+              "parameter": {
+                "en": "Prevailing CFA stated for feeder-level solarisation",
+                "te": "ఫీడర్ స్థాయి సోలారైజేషన్‌కు పేర్కొన్న ప్రస్తుత CFA"
+              },
+              "value": "1.05 crore per MW in general States; 1.75 crore per MW in the North East, hilly region and islands",
+              "unit": {
+                "en": "₹, valid until MNRE announces an update",
+                "te": "₹, MNRE నవీకరణ ప్రకటించే వరకు"
+              },
+              "applicability": {
+                "en": "A January 2024 clarification states these rupee rates as the prevailing CFA. The comprehensive guideline also states a 30/50 percent formula. The calculator shows both. Use the order that is currently in force, and do not take the higher of the two.",
+                "te": "జనవరి 2024 స్పష్టీకరణ ఈ రూపాయి రేట్లను ప్రస్తుత CFAగా చెబుతుంది. సమగ్ర మార్గదర్శకం 30/50 శాతం సూత్రాన్ని కూడా చెబుతుంది. కాలిక్యులేటర్ రెండూ చూపుతుంది. ప్రస్తుతం అమలులో ఉన్న ఆదేశాన్ని వాడండి, రెండింటిలో ఎక్కువదాన్ని తీసుకోకండి."
+              },
+              "status": "verified",
+              "sourceTitle": "MNRE clarification on Component C (FLS), January 2024",
+              "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/01/202401302036265386.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ami",
+      "abbr": "NABARD / AMI",
+      "name": {
+        "en": "Warehouse and cold-store norms (AMI and NABARD model scheme)",
+        "te": "గిడ్డంగి మరియు కోల్డ్ స్టోర్ ప్రమాణాలు (AMI మరియు నాబార్డ్ మోడల్ స్కీమ్)"
+      },
+      "ministry": {
+        "en": "AMI is a sub-scheme of ISAM, Department of Agriculture & Farmers Welfare. NABARD is the channelising agency.",
+        "te": "AMI అనేది ISAM ఉప పథకం, వ్యవసాయ మరియు రైతు సంక్షేమ శాఖ. నాబార్డ్ ఛానలైజింగ్ ఏజెన్సీ."
+      },
+      "portal": "https://www.nabard.org/content1.aspx?catid=23&id=702&mid=23",
+      "guideline": {
+        "title": "NABARD Circular No. 314 / DoA&FW orders of November and December 2024, with the 2018 AMI operational guidelines",
+        "url": "https://www.nabard.org/auth/writereaddata/tender/2312243605Cir_314_E.pdf"
+      },
+      "headline": {
+        "en": "Godown cost norms revised to ₹6,000–₹8,000 per MT. PACS subsidy 33.33%. Cold-store rupee rates follow MIDH.",
+        "te": "గిడ్డంగి ఖర్చు ప్రమాణాలు MTకు ₹6,000–₹8,000కు సవరణ. PACS సబ్సిడీ 33.33%. కోల్డ్ స్టోర్ రూపాయి రేట్లు MIDHను అనుసరిస్తాయి."
+      },
+      "summary": {
+        "en": "Use this check for warehouse dimensions and for the subsidy cost norms NABARD channels under the Agricultural Marketing Infrastructure sub-scheme. The November 2024 order said detailed AMI guidelines would be issued later. Structural dimensions come from the NABARD rural-godown model scheme, which is older than the subsidy revision.",
+        "te": "గిడ్డంగి కొలతలకు మరియు నాబార్డ్ అగ్రికల్చరల్ మార్కెటింగ్ ఇన్‌ఫ్రాస్ట్రక్చర్ ఉప పథకం కింద పంపే సబ్సిడీ ఖర్చు ప్రమాణాలకు ఈ తనిఖీ వాడండి. నవంబర్ 2024 ఆదేశం వివరమైన AMI మార్గదర్శకాలు తర్వాత వస్తాయని చెప్పింది. నిర్మాణ కొలతలు నాబార్డ్ రూరల్ గిడ్డంగి మోడల్ స్కీమ్ నుండి. అది సబ్సిడీ సవరణ కంటే పాతది."
+      },
+      "window": {
+        "en": "NABARD's scheme page says the Ministry continued the AMI sub-scheme up to 31 March 2026. The revised cost norms apply to term loans sanctioned on or after 10 November 2024. Whether new sanctions continued after 31 March 2026 was not verified.",
+        "te": "నాబార్డ్ పథక పేజీ మంత్రిత్వ శాఖ AMI ఉప పథకాన్ని 31 మార్చి 2026 వరకు కొనసాగించిందని చెబుతుంది. సవరించిన ఖర్చు ప్రమాణాలు 10 నవంబర్ 2024న లేదా తర్వాత మంజూరైన టర్మ్ లోన్లకు. 31 మార్చి 2026 తర్వాత కొత్త మంజూరులు కొనసాగాయా అనేది ధృవీకరించలేదు."
+      },
+      "norms": [
+        {
+          "id": "ami-cost-plain-low",
+          "parameter": {
+            "en": "Storage cost norm, areas other than the North East, up to 1,000 MT",
+            "te": "నిల్వ ఖర్చు ప్రమాణం, ఈశాన్యం కాకుండా ఇతర ప్రాంతాలు, 1,000 MT వరకు"
+          },
+          "value": "7000",
+          "unit": {
+            "en": "₹ per MT",
+            "te": "₹ MTకు"
+          },
+          "applicability": {
+            "en": "Revised from ₹3,500 per MT. Used for calculating subsidy. It is a ceiling on the cost admitted for subsidy, not a quotation for civil work.",
+            "te": "MTకు ₹3,500 నుండి సవరణ. సబ్సిడీ లెక్కకు వాడతారు. ఇది సబ్సిడీకి అంగీకరించే ఖర్చుపై పరిమితి, సివిల్ పని కొటేషన్ కాదు."
+          },
+          "status": "verified",
+          "sourceTitle": "NABARD Circular 314 of 20 December 2024, enclosing the DoA&FW revision",
+          "sourceUrl": "https://www.nabard.org/auth/writereaddata/tender/2312243605Cir_314_E.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ami-cost-plain-high",
+          "parameter": {
+            "en": "Storage cost norm, areas other than the North East, above 1,000 MT up to the capacity ceiling",
+            "te": "నిల్వ ఖర్చు ప్రమాణం, ఈశాన్యం కాకుండా ఇతర ప్రాంతాలు, 1,000 MT పైన సామర్థ్య పరిమితి వరకు"
+          },
+          "value": "6000",
+          "unit": {
+            "en": "₹ per MT",
+            "te": "₹ MTకు"
+          },
+          "applicability": {
+            "en": "Revised from ₹3,000 per MT. The amendment does not say that the first 1,000 MT of a larger godown stays at ₹7,000. The calculator therefore does not blend the two rates.",
+            "te": "MTకు ₹3,000 నుండి సవరణ. పెద్ద గిడ్డంగిలో మొదటి 1,000 MT ₹7,000 వద్ద ఉంటుందని సవరణ చెప్పదు. అందుకే కాలిక్యులేటర్ రెండు రేట్లను కలపదు."
+          },
+          "status": "verified",
+          "sourceTitle": "NABARD Circular 314 of 20 December 2024",
+          "sourceUrl": "https://www.nabard.org/auth/writereaddata/tender/2312243605Cir_314_E.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ami-cost-ne",
+          "parameter": {
+            "en": "Storage cost norm, North Eastern States",
+            "te": "నిల్వ ఖర్చు ప్రమాణం, ఈశాన్య రాష్ట్రాలు"
+          },
+          "value": "8000",
+          "unit": {
+            "en": "₹ per MT",
+            "te": "₹ MTకు"
+          },
+          "applicability": {
+            "en": "Revised from ₹4,000 per MT.",
+            "te": "MTకు ₹4,000 నుండి సవరణ."
+          },
+          "status": "verified",
+          "sourceTitle": "NABARD Circular 314 of 20 December 2024",
+          "sourceUrl": "https://www.nabard.org/auth/writereaddata/tender/2312243605Cir_314_E.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ami-pacs-rate",
+          "parameter": {
+            "en": "Subsidy rate for PACS",
+            "te": "PACSలకు సబ్సిడీ రేటు"
+          },
+          "value": "33.33",
+          "unit": {
+            "en": "% of the admitted capital cost",
+            "te": "% అంగీకరించిన మూలధన ఖర్చు"
+          },
+          "applicability": {
+            "en": "Revised from 25%. PIB states the same revision as ₹2,333 per MT in plain areas and ₹2,666 per MT in the North East, which is 33.33% of ₹7,000 and of ₹8,000. PACS may also receive additional subsidy up to one-third of the admissible storage subsidy for ancillary works such as boundary wall, internal road, drainage, weighing, grading, packing, quality testing and fire fighting.",
+            "te": "25% నుండి సవరణ. PIB అదే సవరణను మైదాన ప్రాంతాల్లో MTకు ₹2,333 మరియు ఈశాన్యంలో MTకు ₹2,666గా చెబుతుంది. అవి ₹7,000 మరియు ₹8,000ల 33.33%. PACSలకు గోడ, అంతర్గత రోడ్డు, డ్రైనేజీ, తూకం, గ్రేడింగ్, ప్యాకింగ్, నాణ్యత పరీక్ష మరియు అగ్నిమాపకం వంటి అనుబంధ పనులకు అంగీకార నిల్వ సబ్సిడీలో మూడవ వంతు వరకు అదనపు సబ్సిడీ ఉండవచ్చు."
+          },
+          "status": "verified",
+          "sourceTitle": "NABARD Circular 314; PIB release PRID 2237650",
+          "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237650",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ami-other-rates",
+          "parameter": {
+            "en": "Subsidy rates other than the revised PACS rate",
+            "te": "సవరించిన PACS రేటు కాకుండా ఇతర సబ్సిడీ రేట్లు"
+          },
+          "value": "33.33% for FPOs, women, SC and ST in other areas; 25% for other beneficiaries; 33.33% in the North East and hilly areas",
+          "unit": {
+            "en": "% , from the 2018 operational guidelines",
+            "te": "% , 2018 కార్యాచరణ మార్గదర్శకాల నుండి"
+          },
+          "applicability": {
+            "en": "The 2018 pattern. The November 2024 order said detailed guidelines would follow and the readable amendment changed the PACS rate and the cost norms. Treat these other percents as the last full pattern located, and confirm them before sanction.",
+            "te": "2018 విధానం. నవంబర్ 2024 ఆదేశం వివర మార్గదర్శకాలు తర్వాత వస్తాయని చెప్పింది. చదవగలిగిన సవరణ PACS రేటు మరియు ఖర్చు ప్రమాణాలను మార్చింది. ఈ ఇతర శాతాలను దొరికిన చివరి పూర్తి విధానంగా భావించి, మంజూరుకు ముందు ధృవీకరించండి."
+          },
+          "status": "verified",
+          "sourceTitle": "AMI operational guidelines effective 22 October 2018, paragraph 9.1",
+          "sourceUrl": "https://slbcgujarat.in/wp-content/uploads/2018/12/AMI-Guidelines-wef-22.10.18-to-banks.pdf",
+          "lastVerified": "2026-12-02",
+          "note": {
+            "en": "Hilly area in that guideline is a place more than 1,000 metres above mean sea level. The 2018 rupee ceilings (₹75 lakh, ₹100 lakh and ₹133.20 lakh) belonged to the old per-MT rates and are not reused here.",
+            "te": "ఆ మార్గదర్శకంలో కొండ ప్రాంతం సగటు సముద్ర మట్టానికి 1,000 మీటర్లకు పైన. 2018 రూపాయి పరిమితులు (₹75 లక్షలు, ₹100 లక్షలు, ₹133.20 లక్షలు) పాత MT రేట్లకు చెందినవి, ఇక్కడ మళ్లీ వాడలేదు."
+          }
+        },
+        {
+          "id": "ami-ceiling-rupee",
+          "parameter": {
+            "en": "Overall rupee ceiling on storage subsidy after the 2024 revision",
+            "te": "2024 సవరణ తర్వాత నిల్వ సబ్సిడీపై మొత్తం రూపాయి పరిమితి"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "The 2018 guidelines capped subsidy in rupees as well as per MT. The December 2024 circular text that could be read does not restate a rupee ceiling. The calculator therefore does not apply ₹75 lakh or ₹100 lakh.",
+            "te": "2018 మార్గదర్శకాలు సబ్సిడీని రూపాయల్లో మరియు MTకు కూడా పరిమితం చేశాయి. చదవగలిగిన డిసెంబర్ 2024 సర్క్యులర్ పాఠం రూపాయి పరిమితిని మళ్లీ చెప్పలేదు. అందుకే కాలిక్యులేటర్ ₹75 లక్షలు లేదా ₹100 లక్షలు వర్తింపజేయదు."
+          },
+          "status": "unverified",
+          "sourceTitle": "NABARD Circular 314 of 20 December 2024",
+          "sourceUrl": "https://www.nabard.org/auth/writereaddata/tender/2312243605Cir_314_E.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ami-capacity",
+          "parameter": {
+            "en": "Eligible storage capacity",
+            "te": "అర్హ నిల్వ సామర్థ్యం"
+          },
+          "value": "50 to 5,000 MT for all promoters; 50 to 10,000 MT for State agencies",
+          "unit": {
+            "en": "metric tonnes",
+            "te": "మెట్రిక్ టన్నులు"
+          },
+          "applicability": {
+            "en": "The 2024 amendment text keeps this capacity band. State-agency silos up to 15,000 MT appear in the 2018 guidelines; confirm that silo band in the detailed guidelines.",
+            "te": "2024 సవరణ పాఠం ఈ సామర్థ్య బ్యాండ్‌ను ఉంచుతుంది. రాష్ట్ర సంస్థ సైలోలు 15,000 MT వరకు 2018 మార్గదర్శకాల్లో ఉన్నాయి. వివర మార్గదర్శకాల్లో ఆ సైలో బ్యాండ్‌ను ధృవీకరించండి."
+          },
+          "status": "verified",
+          "sourceTitle": "AMI operational guidelines, 2018, paragraph 4.7, restated in the 2024 amendment annexure",
+          "sourceUrl": "https://www.nabard.org/auth/writereaddata/tender/2312243605Cir_314_E.pdf",
+          "lastVerified": "2026-12-02"
+        },
+        {
+          "id": "ami-open",
+          "parameter": {
+            "en": "Whether new AMI sanctions are open after 31 March 2026",
+            "te": "31 మార్చి 2026 తర్వాత కొత్త AMI మంజూరులు తెరిచి ఉన్నాయా"
+          },
+          "value": null,
+          "unit": {
+            "en": "",
+            "te": ""
+          },
+          "applicability": {
+            "en": "NABARD's public page says continuation was approved up to 31 March 2026. An extension was not verified on 2 December 2026.",
+            "te": "నాబార్డ్ బహిరంగ పేజీ కొనసాగింపు 31 మార్చి 2026 వరకు ఆమోదమైందని చెబుతుంది. పొడిగింపు 2 డిసెంబర్ 2026న ధృవీకరించలేదు."
+          },
+          "status": "unverified",
+          "sourceTitle": "NABARD page on the AMI sub-scheme of ISAM",
+          "sourceUrl": "https://www.nabard.org/content1.aspx?catid=23&id=702&mid=23",
+          "lastVerified": "2026-12-02"
+        }
+      ],
+      "eligibility": [
+        {
+          "id": "ami-credit",
+          "text": {
+            "en": "AMI is for new credit-linked projects. NABARD channels subsidy for institutions eligible for its refinance, and for other financial institutions DAC&FW has approved, such as State Financial Corporations.",
+            "te": "AMI కొత్త రుణంతో ముడిపడిన ప్రాజెక్టులకు. నాబార్డ్ తన రీఫైనాన్స్‌కు అర్హ సంస్థలకు మరియు DAC&FW ఆమోదించిన ఇతర ఆర్థిక సంస్థలకు, రాష్ట్ర ఆర్థిక సంస్థల వంటి వాటికి, సబ్సిడీని ఛానల్ చేస్తుంది."
+          }
+        },
+        {
+          "id": "ami-allied",
+          "text": {
+            "en": "Storage assistance is on the capital cost of the project, including allied facilities functionally required to operate it: boundary wall, internal road, internal drainage, weighing, grading, packing, quality testing and certification, and fire-fighting equipment.",
+            "te": "నిల్వ సహాయం ప్రాజెక్టు మూలధన ఖర్చుపై, దాన్ని నడపడానికి కావలసిన అనుబంధ సదుపాయాలతో: గోడ, అంతర్గత రోడ్డు, అంతర్గత డ్రైనేజీ, తూకం, గ్రేడింగ్, ప్యాకింగ్, నాణ్యత పరీక్ష మరియు ధృవీకరణ, అగ్నిమాపక పరికరాలు."
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "ami-doc",
+          "status": "confirm",
+          "text": {
+            "en": "The bank appraises the project and a chartered accountant certifies eligible capital cost. The claim goes through NABARD. Title, estimate and drawing requirements are the lender's and the scheme claim manual's. Confirm the current claim checklist with the financing bank.",
+            "te": "బ్యాంకు ప్రాజెక్టును అప్రైజ్ చేస్తుంది, చార్టర్డ్ అకౌంటెంట్ అర్హ మూలధన ఖర్చును ధృవీకరిస్తారు. క్లెయిమ్ నాబార్డ్ ద్వారా వెళ్తుంది. హక్కు, అంచనా మరియు డ్రాయింగ్ అవసరాలు రుణదాతవి మరియు క్లెయిమ్ మాన్యువల్‌వి. ప్రస్తుత క్లెయిమ్ జాబితాను బ్యాంకు వద్ద ధృవీకరించండి."
+          }
+        }
+      ],
+      "projectTypes": [
+        {
+          "id": "godown",
+          "name": {
+            "en": "Rural godown / warehouse",
+            "te": "రూరల్ గిడ్డంగి / వేర్‌హౌస్"
+          },
+          "blurb": {
+            "en": "Subsidy cost norms from the 2024 AMI revision. Dimensions from the NABARD rural-godown model scheme. The dock-versus-no-dock difference is not verified.",
+            "te": "2024 AMI సవరణ నుండి సబ్సిడీ ఖర్చు ప్రమాణాలు. నాబార్డ్ రూరల్ గిడ్డంగి మోడల్ స్కీమ్ నుండి కొలతలు. డాక్ ఉన్న మరియు లేని తేడా ధృవీకరించబడలేదు."
+          },
+          "calculator": {
+            "type": "ami-storage",
+            "constants": {
+              "minMt": 50,
+              "maxMtGeneral": 5000,
+              "maxMtState": 10000,
+              "pibPlainPerMt": 2333,
+              "pibNePerMt": 2666,
+              "rates": [
+                {
+                  "id": "plain-1000",
+                  "ratePerMt": 7000,
+                  "label": {
+                    "en": "Other areas, capacity up to 1,000 MT — ₹7,000/MT",
+                    "te": "ఇతర ప్రాంతాలు, 1,000 MT వరకు — ₹7,000/MT"
+                  }
+                },
+                {
+                  "id": "plain-above",
+                  "ratePerMt": 6000,
+                  "label": {
+                    "en": "Other areas, above 1,000 MT — ₹6,000/MT",
+                    "te": "ఇతర ప్రాంతాలు, 1,000 MT పైన — ₹6,000/MT"
+                  }
+                },
+                {
+                  "id": "ne",
+                  "ratePerMt": 8000,
+                  "label": {
+                    "en": "North Eastern States — ₹8,000/MT",
+                    "te": "ఈశాన్య రాష్ట్రాలు — ₹8,000/MT"
+                  }
+                }
+              ],
+              "subsidies": [
+                {
+                  "id": "pacs",
+                  "rate": 0.3333,
+                  "label": {
+                    "en": "PACS — 33.33% (2024 revision)",
+                    "te": "PACS — 33.33% (2024 సవరణ)"
+                  }
+                },
+                {
+                  "id": "special",
+                  "rate": 0.3333,
+                  "label": {
+                    "en": "FPO, women, SC, ST, or North East / hilly — 33.33% (2018 pattern)",
+                    "te": "FPO, మహిళలు, SC, ST లేదా ఈశాన్యం / కొండ — 33.33% (2018 విధానం)"
+                  }
+                },
+                {
+                  "id": "other",
+                  "rate": 0.25,
+                  "label": {
+                    "en": "Other beneficiaries — 25% (2018 pattern)",
+                    "te": "ఇతర లబ్ధిదారులు — 25% (2018 విధానం)"
+                  }
+                }
+              ]
+            }
+          },
+          "eligibility": [
+            {
+              "id": "ami-godown-eligible",
+              "text": {
+                "en": "Godowns, including standalone silos for food grains, with the ancillary facilities needed to operate them, are eligible storage infrastructure. Railway siding is excluded.",
+                "te": "వాటిని నడపడానికి కావలసిన అనుబంధ సదుపాయాలతో ఆహార ధాన్యాల స్టాండ్‌అలోన్ సైలోలతో సహా గిడ్డంగులు అర్హ నిల్వ మౌలిక సదుపాయం. రైల్వే సైడింగ్ మినహాయింపు."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "godown-sizes",
+              "parameter": {
+                "en": "Capacity classes in the rural-godown model scheme",
+                "te": "రూరల్ గిడ్డంగి మోడల్ స్కీమ్‌లో సామర్థ్య తరగతులు"
+              },
+              "value": "Small 50, 100, 200 and 250 MT; medium 500, 1,000 and 2,000 MT; large above 2,000 MT",
+              "unit": {
+                "en": "metric tonnes",
+                "te": "మెట్రిక్ టన్నులు"
+              },
+              "applicability": {
+                "en": "At 1,000 MT and above the godown may be divided into compartments. The publication year is not printed on the hosted copy.",
+                "te": "1,000 MT మరియు పైన గిడ్డంగిని కంపార్ట్‌మెంట్లుగా విభజించవచ్చు. హోస్ట్ చేసిన కాపీపై ప్రచురణ సంవత్సరం అచ్చు కాలేదు."
+              },
+              "status": "model-scheme",
+              "sourceTitle": "NABARD model scheme for a rural godown, hosted by TNAU Agritech",
+              "sourceUrl": "https://agritech.tnau.ac.in/banking/nabard_pdf/Farm%20mechanization/1.Model_scheme_on_construction_of_Rural_Godown.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "godown-plinth",
+              "parameter": {
+                "en": "Plinth height, road-fed godown",
+                "te": "ప్లింత్ ఎత్తు, రోడ్డు ద్వారా నింపే గిడ్డంగి"
+              },
+              "value": "about 80",
+              "unit": {
+                "en": "cm above finished ground level",
+                "te": "పూర్తయిన నేల స్థాయికి పైన సెం.మీ"
+              },
+              "applicability": {
+                "en": "A rat-guard projection of 15 cm to 18 cm may be provided at 0.75 m to 0.80 m plinth height. Moveable steps are pulled away when not in use. This is one road-fed design. It is not a paired with-dock and without-dock table.",
+                "te": "0.75 మీ నుండి 0.80 మీ ప్లింత్ ఎత్తు వద్ద 15 సెం.మీ నుండి 18 సెం.మీ ఎలుక అడ్డు ప్రొజెక్షన్ ఇవ్వవచ్చు. వాడనప్పుడు కదిలే మెట్లను లాగేస్తారు. ఇది ఒక రోడ్డు-ఫెడ్ డిజైన్. డాక్ ఉన్న మరియు లేని జంట పట్టిక కాదు."
+              },
+              "status": "model-scheme",
+              "sourceTitle": "NABARD model scheme for a rural godown, hosted by TNAU Agritech",
+              "sourceUrl": "https://agritech.tnau.ac.in/banking/nabard_pdf/Farm%20mechanization/1.Model_scheme_on_construction_of_Rural_Godown.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "godown-height",
+              "parameter": {
+                "en": "Height of a road-fed godown",
+                "te": "రోడ్డు ద్వారా నింపే గిడ్డంగి ఎత్తు"
+              },
+              "value": "5.60",
+              "unit": {
+                "en": "m from floor level to the tie level of the truss",
+                "te": "నేల నుండి ట్రస్ టై స్థాయి వరకు మీటర్లు"
+              },
+              "applicability": {
+                "en": "The model scheme states the height of a road-fed godown as 5.6 m, and the truss fixing height as 5.60 m for the road-fed godown.",
+                "te": "మోడల్ స్కీమ్ రోడ్డు-ఫెడ్ గిడ్డంగి ఎత్తు 5.6 మీ అని, రోడ్డు-ఫెడ్ గిడ్డంగికి ట్రస్ బిగింపు ఎత్తు 5.60 మీ అని చెబుతుంది."
+              },
+              "status": "model-scheme",
+              "sourceTitle": "NABARD model scheme for a rural godown, hosted by TNAU Agritech",
+              "sourceUrl": "https://agritech.tnau.ac.in/banking/nabard_pdf/Farm%20mechanization/1.Model_scheme_on_construction_of_Rural_Godown.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "godown-platform",
+              "parameter": {
+                "en": "Loading platform, road-fed godown",
+                "te": "లోడింగ్ ప్లాట్‌ఫాం, రోడ్డు-ఫెడ్ గిడ్డంగి"
+              },
+              "value": "2.45",
+              "unit": {
+                "en": "m minimum width",
+                "te": "మీ కనిష్ఠ వెడల్పు"
+              },
+              "applicability": {
+                "en": "Along the length of the godown, outward slope of 1 in 40, preferably covered.",
+                "te": "గిడ్డంగి పొడవునా, బయటికి 1 ఇన్ 40 వాలు, సాధ్యమైతే కప్పబడి ఉంటుంది."
+              },
+              "status": "model-scheme",
+              "sourceTitle": "NABARD model scheme for a rural godown, hosted by TNAU Agritech",
+              "sourceUrl": "https://agritech.tnau.ac.in/banking/nabard_pdf/Farm%20mechanization/1.Model_scheme_on_construction_of_Rural_Godown.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "godown-stack",
+              "parameter": {
+                "en": "Ideal bag stack",
+                "te": "ఆదర్శ సంచుల స్టాక్"
+              },
+              "value": "9.15 × 6.10 × 4.57",
+              "unit": {
+                "en": "m, length × width × height",
+                "te": "మీ, పొడవు × వెడల్పు × ఎత్తు"
+              },
+              "applicability": {
+                "en": "The model scheme prints 9.15 m × 6.1 m × 4.57 m.",
+                "te": "మోడల్ స్కీమ్ 9.15 మీ × 6.1 మీ × 4.57 మీ అచ్చు వేస్తుంది."
+              },
+              "status": "model-scheme",
+              "sourceTitle": "NABARD model scheme for a rural godown, hosted by TNAU Agritech",
+              "sourceUrl": "https://agritech.tnau.ac.in/banking/nabard_pdf/Farm%20mechanization/1.Model_scheme_on_construction_of_Rural_Godown.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "godown-dpc",
+              "parameter": {
+                "en": "Damp-proof course",
+                "te": "డాంప్-ప్రూఫ్ కోర్సు"
+              },
+              "value": "40 on brick masonry; 50 on stone masonry",
+              "unit": {
+                "en": "mm minimum thickness",
+                "te": "మి.మీ కనిష్ఠ మందం"
+              },
+              "applicability": {
+                "en": "Well graded concrete with a waterproofing compound. Plinth filling in layers not exceeding 200 mm.",
+                "te": "వాటర్‌ప్రూఫింగ్ కాంపౌండ్‌తో బాగా గ్రేడ్ చేసిన కాంక్రీట్. ప్లింత్ నింపే పొరలు 200 మి.మీ మించకూడదు."
+              },
+              "status": "model-scheme",
+              "sourceTitle": "NABARD model scheme for a rural godown, hosted by TNAU Agritech",
+              "sourceUrl": "https://agritech.tnau.ac.in/banking/nabard_pdf/Farm%20mechanization/1.Model_scheme_on_construction_of_Rural_Godown.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "godown-vent",
+              "parameter": {
+                "en": "Ventilators",
+                "te": "వెంటిలేటర్లు"
+              },
+              "value": "15",
+              "unit": {
+                "en": "cm below the top edge of the wall, measured inside",
+                "te": "గోడ పై అంచుకు కింద సెం.మీ, లోపలి నుండి కొలత"
+              },
+              "applicability": {
+                "en": "Adequate ventilation as per warehouse norms.",
+                "te": "గిడ్డంగి ప్రమాణాల ప్రకారం తగిన వెంటిలేషన్."
+              },
+              "status": "model-scheme",
+              "sourceTitle": "NABARD model scheme for a rural godown, hosted by TNAU Agritech",
+              "sourceUrl": "https://agritech.tnau.ac.in/banking/nabard_pdf/Farm%20mechanization/1.Model_scheme_on_construction_of_Rural_Godown.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "godown-dock-delta",
+              "parameter": {
+                "en": "Plinth and height difference, grain warehouse with a truck-loading dock versus without one",
+                "te": "ట్రక్ లోడింగ్ డాక్ ఉన్న మరియు లేని ధాన్యపు గిడ్డంగి మధ్య ప్లింత్ మరియు ఎత్తు తేడా"
+              },
+              "value": null,
+              "unit": {
+                "en": "",
+                "te": ""
+              },
+              "applicability": {
+                "en": "The model scheme gives one road-fed plinth of about 80 cm, one tie height of 5.60 m and one platform width of 2.45 m. It does not publish a second column for a raised truck dock. NHB's pack-house dock of about 1.06 m is a different building and is recorded under MIDH. No official side-by-side grain-godown drawing was found in this review.",
+                "te": "మోడల్ స్కీమ్ ఒక రోడ్డు-ఫెడ్ ప్లింత్ సుమారు 80 సెం.మీ, ఒక టై ఎత్తు 5.60 మీ మరియు ఒక ప్లాట్‌ఫాం వెడల్పు 2.45 మీ ఇస్తుంది. ఎత్తైన ట్రక్ డాక్‌కు రెండో నిలువు వరుస ప్రచురించదు. NHB ప్యాక్ హౌస్ డాక్ సుమారు 1.06 మీ వేరే భవనం, అది MIDH కింద ఉంది. ఈ సమీక్షలో అధికారిక పక్కపక్క ధాన్యపు గిడ్డంగి డ్రాయింగ్ దొరకలేదు."
+              },
+              "status": "unverified",
+              "sourceTitle": "NABARD model scheme for a rural godown, hosted by TNAU Agritech",
+              "sourceUrl": "https://agritech.tnau.ac.in/banking/nabard_pdf/Farm%20mechanization/1.Model_scheme_on_construction_of_Rural_Godown.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "godown-rail",
+              "parameter": {
+                "en": "Rail-fed godown height and platform width",
+                "te": "రైలు-ఫెడ్ గిడ్డంగి ఎత్తు మరియు ప్లాట్‌ఫాం వెడల్పు"
+              },
+              "value": null,
+              "unit": {
+                "en": "",
+                "te": ""
+              },
+              "applicability": {
+                "en": "Secondary notes cite IS 607 for a rail-fed height of 6.35 m and a platform of 3.05 m. Those figures were not read from an IS, CWC, FCI or NABARD PDF in this review, so they are not stored as norms.",
+                "te": "ద్వితీయ నోట్స్ రైలు-ఫెడ్ ఎత్తు 6.35 మీ మరియు ప్లాట్‌ఫాం 3.05 మీ కోసం IS 607ను ఉటంకిస్తాయి. ఆ సంఖ్యలు ఈ సమీక్షలో IS, CWC, FCI లేదా నాబార్డ్ PDF నుండి చదవలేదు, కాబట్టి ప్రమాణాలుగా నిల్వ చేయలేదు."
+              },
+              "status": "unverified",
+              "sourceTitle": "NABARD model scheme for a rural godown — road-fed figures only",
+              "sourceUrl": "https://agritech.tnau.ac.in/banking/nabard_pdf/Farm%20mechanization/1.Model_scheme_on_construction_of_Rural_Godown.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "godown-density",
+              "parameter": {
+                "en": "Storage capacity per square metre or per cubic metre",
+                "te": "చదరపు మీటర్‌కు లేదా ఘనపు మీటర్‌కు నిల్వ సామర్థ్యం"
+              },
+              "value": null,
+              "unit": {
+                "en": "",
+                "te": ""
+              },
+              "applicability": {
+                "en": "Consultancy notes quote 1.8 MT per square metre above a stated height and 0.4 MT per cubic metre below it. Those conversion factors were not found in the model scheme or the 2024 AMI circular.",
+                "te": "కన్సల్టెన్సీ నోట్స్ ఒక ఎత్తుకు పైన చదరపు మీటర్‌కు 1.8 MT మరియు దాని కింద ఘనపు మీటర్‌కు 0.4 MT అని ఉటంకిస్తాయి. ఆ మార్పిడి కారకాలు మోడల్ స్కీమ్ లేదా 2024 AMI సర్క్యులర్‌లో దొరకలేదు."
+              },
+              "status": "unverified",
+              "sourceTitle": "NABARD Circular 314 of 20 December 2024",
+              "sourceUrl": "https://www.nabard.org/auth/writereaddata/tender/2312243605Cir_314_E.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "godown-old-cost",
+              "parameter": {
+                "en": "Construction outlay in the rural-godown model scheme",
+                "te": "రూరల్ గిడ్డంగి మోడల్ స్కీమ్‌లో నిర్మాణ వ్యయం"
+              },
+              "value": "2800 per MT up to 2,000 MT; 2000 per MT above 2,000 MT",
+              "unit": {
+                "en": "₹ per MT, historical",
+                "te": "₹ MTకు, చారిత్రకం"
+              },
+              "applicability": {
+                "en": "Printed in the model scheme, including land and preoperative expenses. It is not the current AMI subsidy cost norm. Use ₹6,000, ₹7,000 or ₹8,000 per MT from the 2024 revision for subsidy arithmetic.",
+                "te": "భూమి మరియు ప్రీఆపరేటివ్ ఖర్చులతో సహా మోడల్ స్కీమ్‌లో అచ్చయింది. ఇది ప్రస్తుత AMI సబ్సిడీ ఖర్చు ప్రమాణం కాదు. సబ్సిడీ లెక్కకు 2024 సవరణలోని MTకు ₹6,000, ₹7,000 లేదా ₹8,000 వాడండి."
+              },
+              "status": "historical",
+              "sourceTitle": "NABARD model scheme for a rural godown, hosted by TNAU Agritech",
+              "sourceUrl": "https://agritech.tnau.ac.in/banking/nabard_pdf/Farm%20mechanization/1.Model_scheme_on_construction_of_Rural_Godown.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "cold",
+          "name": {
+            "en": "Cold storage under AMI",
+            "te": "AMI కింద కోల్డ్ స్టోరేజ్"
+          },
+          "blurb": {
+            "en": "Standalone standardised cold stores up to 1,000 MT follow MIDH cost norms. There is no separate current NABARD rupee-per-MT rate in the circular that was read.",
+            "te": "1,000 MT వరకు స్టాండ్‌అలోన్ ప్రామాణిక కోల్డ్ స్టోర్లు MIDH ఖర్చు ప్రమాణాలను అనుసరిస్తాయి. చదివిన సర్క్యులర్‌లో వేరే ప్రస్తుత నాబార్డ్ MTకు రూపాయి రేటు లేదు."
+          },
+          "calculator": {
+            "type": "cold-volume",
+            "constants": {
+              "cumPerMt": 3.4
+            }
+          },
+          "eligibility": [
+            {
+              "id": "ami-cs-1000",
+              "text": {
+                "en": "A 29 March 2022 NABARD clarification says standalone cold storage above 1,000 MT is not eligible for AMI subsidy because it is on the negative list. A standalone standardised cold store up to 1,000 MT, built to NCCD standards, is allowed as per MIDH cost norms, subject to the non-storage subsidy pattern in paragraph 9.2 of the AMI guidelines.",
+                "te": "29 మార్చి 2022 నాబార్డ్ స్పష్టీకరణ 1,000 MT పైన స్టాండ్‌అలోన్ కోల్డ్ స్టోరేజ్ AMI సబ్సిడీకి అర్హం కాదని చెబుతుంది, ఎందుకంటే అది నెగటివ్ జాబితాలో ఉంది. NCCD ప్రమాణాలకు నిర్మించిన 1,000 MT వరకు స్టాండ్‌అలోన్ ప్రామాణిక కోల్డ్ స్టోర్ MIDH ఖర్చు ప్రమాణాల ప్రకారం అనుమతి, AMI మార్గదర్శకాల పేరా 9.2లోని నాన్-స్టోరేజ్ సబ్సిడీ విధానానికి లోబడి."
+              }
+            },
+            {
+              "id": "ami-cs-midh",
+              "text": {
+                "en": "For the per-MT civil and PEB rates (₹9,600 and ₹12,000) and the 35/50 assistance pattern, use the MIDH cold-storage check. Those are the rates the April 2025 MIDH guidelines publish. AMI points to MIDH rather than printing its own table.",
+                "te": "MTకు సివిల్ మరియు PEB రేట్లకు (₹9,600 మరియు ₹12,000) మరియు 35/50 సహాయ విధానానికి MIDH కోల్డ్ స్టోరేజ్ తనిఖీ వాడండి. అవి ఏప్రిల్ 2025 MIDH మార్గదర్శకాలు ప్రచురించే రేట్లు. AMI తన పట్టిక అచ్చు వేయకుండా MIDHను సూచిస్తుంది."
+              }
+            }
+          ],
+          "documents": [],
+          "norms": [
+            {
+              "id": "ami-cs-limit",
+              "parameter": {
+                "en": "Standalone cold store eligible under AMI",
+                "te": "AMI కింద అర్హమైన స్టాండ్‌అలోన్ కోల్డ్ స్టోర్"
+              },
+              "value": "1000",
+              "unit": {
+                "en": "MT maximum",
+                "te": "MT గరిష్ఠం"
+              },
+              "applicability": {
+                "en": "Above this capacity the 2022 clarification places standalone cold storage on the negative list.",
+                "te": "ఈ సామర్థ్యానికి పైన 2022 స్పష్టీకరణ స్టాండ్‌అలోన్ కోల్డ్ స్టోరేజ్‌ను నెగటివ్ జాబితాలో పెడుతుంది."
+              },
+              "status": "verified",
+              "sourceTitle": "NABARD clarification of 29 March 2022, as reported from Circular No. 1689/2022; see also AMI guidelines paragraph 4.9",
+              "sourceUrl": "https://slbcgujarat.in/wp-content/uploads/2018/12/AMI-Guidelines-wef-22.10.18-to-banks.pdf",
+              "lastVerified": "2026-12-02",
+              "note": {
+                "en": "The 1,000 MT allowance is paragraph 4.9 of the 2018 AMI guidelines. The negative-list clarification for capacity above 1,000 MT is the 29 March 2022 NABARD circular summarised at https://teamleaseregtech.com/updates/article/16681/nabard-clarifies-on-eligibility-of-standalone-cold-storage-under-ami-s/.",
+                "te": "1,000 MT అనుమతి 2018 AMI మార్గదర్శకాల పేరా 4.9. 1,000 MT పైన నెగటివ్ జాబితా 29 మార్చి 2022 నాబార్డ్ సర్క్యులర్."
+              }
+            },
+            {
+              "id": "ami-cs-own-rate",
+              "parameter": {
+                "en": "A NABARD cold-store cost norm in ₹ per MT, separate from MIDH",
+                "te": "MIDH కాకుండా వేరుగా నాబార్డ్ కోల్డ్ స్టోర్ ఖర్చు ప్రమాణం, MTకు ₹"
+              },
+              "value": null,
+              "unit": {
+                "en": "",
+                "te": ""
+              },
+              "applicability": {
+                "en": "The AMI text that was read says standalone cold stores up to 1,000 MT follow MIDH cost norms. It does not print a NABARD-only rupee rate. Older NHB tables of ₹8,000 per MT and similar were not used, because the April 2025 MIDH norms supersede them for this check.",
+                "te": "చదివిన AMI పాఠం 1,000 MT వరకు స్టాండ్‌అలోన్ కోల్డ్ స్టోర్లు MIDH ఖర్చు ప్రమాణాలను అనుసరిస్తాయని చెబుతుంది. నాబార్డ్ మాత్రమే అయిన రూపాయి రేటు అచ్చు వేయదు. MTకు ₹8,000 వంటి పాత NHB పట్టికలు ఈ తనిఖీకి వాడలేదు, ఎందుకంటే ఏప్రిల్ 2025 MIDH ప్రమాణాలు వాటి స్థానంలో ఉన్నాయి."
+              },
+              "status": "unverified",
+              "sourceTitle": "AMI operational guidelines, 2018, paragraph 4.9",
+              "sourceUrl": "https://slbcgujarat.in/wp-content/uploads/2018/12/AMI-Guidelines-wef-22.10.18-to-banks.pdf",
+              "lastVerified": "2026-12-02"
+            },
+            {
+              "id": "ami-cs-para92",
+              "parameter": {
+                "en": "AMI subsidy percent for a standalone cold store (paragraph 9.2, non-storage pattern)",
+                "te": "స్టాండ్‌అలోన్ కోల్డ్ స్టోర్‌కు AMI సబ్సిడీ శాతం (పేరా 9.2, నాన్-స్టోరేజ్ విధానం)"
+              },
+              "value": null,
+              "unit": {
+                "en": "",
+                "te": ""
+              },
+              "applicability": {
+                "en": "Paragraph 4.9 points to the non-storage subsidy pattern in paragraph 9.2. The 2024 amendment that was read revises storage (godown) rates and does not restate paragraph 9.2. The percent is therefore not calculated here. If the project is assisted under MIDH instead, use the MIDH 35/50 pattern.",
+                "te": "పేరా 4.9 పేరా 9.2లోని నాన్-స్టోరేజ్ సబ్సిడీ విధానాన్ని సూచిస్తుంది. చదివిన 2024 సవరణ గిడ్డంగి రేట్లను సవరిస్తుంది, పేరా 9.2ను మళ్లీ చెప్పదు. అందుకే శాతం ఇక్కడ లెక్కించలేదు. ప్రాజెక్టు MIDH కింద సహాయం పొందితే MIDH 35/50 విధానం వాడండి."
+              },
+              "status": "unverified",
+              "sourceTitle": "AMI operational guidelines, 2018, paragraphs 4.9 and 9.2",
+              "sourceUrl": "https://slbcgujarat.in/wp-content/uploads/2018/12/AMI-Guidelines-wef-22.10.18-to-banks.pdf",
+              "lastVerified": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
